@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-policy-revision="20261211">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -91,7 +91,8 @@ footer a{color:inherit}
     <a class="brand" href="/"><svg width='28' height='28' viewBox='0 0 28 28' xmlns='http://www.w3.org/2000/svg'><rect width='28' height='28' rx='7' fill='#2f6feb'/><rect x='8' y='12' width='12' height='9' rx='2' fill='#fff'/><path d='M10.5 12v-2.2a3.5 3.5 0 017 0V12' stroke='#fff' stroke-width='1.8' fill='none' stroke-linecap='round'/></svg><span>应用锁 <small>AppLock</small></span></a>
     <div class="spacer"></div>
     <nav class="seg" id="langSeg" aria-label="语言 / Language">
-      <a href="#zh" data-lang="zh">中文</a>
+      <a href="#zh" data-lang="zh">简体中文</a>
+      <a href="#zh-TW" data-lang="zh-TW">繁體中文</a>
       <a href="#en" data-lang="en">English</a>
     </nav>
   </div>
@@ -101,7 +102,7 @@ footer a{color:inherit}
 <!-- ======================= 中文 ======================= -->
 <section class="doc" id="doc-zh" data-doc="zh" lang="zh-CN">
 <h1>「应用锁」隐私政策</h1>
-<p>更新日期：2026年11月20日。开发者：chenzhengsoft；联系邮箱：<a href="mailto:chenzhengsoft@outlook.com">chenzhengsoft@outlook.com</a>。</p>
+<p>更新日期：2026年12月11日。开发者：chenzhengsoft；联系邮箱：<a href="mailto:chenzhengsoft@outlook.com">chenzhengsoft@outlook.com</a>。</p>
 
 <nav class="toc" aria-label="目录">
   <p class="toc-t">目录 / Contents</p>
@@ -112,7 +113,7 @@ footer a{color:inherit}
     <li><a href="#zh-4">4. Cookie 与同类技术</a></li>
     <li><a href="#zh-5">5. 信息的存储与保护</a></li>
     <li><a href="#zh-6">6. 共享、转让与公开披露</a></li>
-    <li><a href="#zh-7">7. 第三方服务</a></li>
+    <li><a href="#zh-7">7. 第三方 SDK 与广告归因</a></li>
     <li><a href="#zh-8">8. 您的权利</a></li>
     <li><a href="#zh-9">9. 未成年人个人信息</a></li>
     <li><a href="#zh-10">10. 政策更新</a></li>
@@ -122,12 +123,12 @@ footer a{color:inherit}
 </nav>
 
 <h2 id="zh-1">1. 应用与账号</h2>
-<p>「应用锁」是一款提供应用上锁、应用隐藏与文件加密隐藏功能的软件，其设计原则是<span class="ph">数据不出机</span>：全部业务逻辑在本机完成，数据保存在您设备的应用沙盒与系统加密存储区中。</p>
+<p>应用锁在本机执行应用锁定、隐藏和私密空间加密。产品配置、App Store 会员服务与您选择开启的统计、诊断及推广衡量会使用网络。</p>
 <p>「应用锁」不设账号体系，也不要求您填写手机号、邮箱等身份信息。商品、购买、恢复与订阅由 Apple 与 App Store 管理，我们不会获得您的 Apple 账户密码、银行卡号或完整付款凭证。</p>
 <p>当您使用某些功能时，我们会在获得您同意后访问必要的系统权限。这些权限用于特定功能，拒绝授权只会使该功能无法使用，不影响您正常使用「应用锁」的其他功能。</p>
 
 <h2 id="zh-2">2. 保存在设备上的内容与权限</h2>
-<p>您的应用锁定配置、独立密码与密码哈希、加密后的文件、入侵拍摄影像以及功能开关状态，保存在设备本地的应用私有区域内。这些内容不会上传至我们的服务器，我们也没有设置自有个人信息服务器。</p>
+<p>应用选择、PIN 验证资料、密钥、私密文件、联系人、笔记和入侵拍摄影像保存在本机。以下统计事件描述功能操作，不包含所选应用清单、相片、笔记、联系人的姓名或号码。</p>
 <p>「应用锁」申请或使用的系统权限如下，权限类型与用途会随产品功能升级而调整，我们会及时更新本列表：</p>
 <table>
 <thead><tr><th>系统权限</th><th>使用场景与目的</th><th>拒绝提供的后果</th></tr></thead>
@@ -137,6 +138,7 @@ footer a{color:inherit}
 <tr><td>相机</td><td>用于入侵拍摄功能，在检测到未经授权的拍摄尝试时记录影像并向您展示警示信息。所拍摄图片仅保存在本机。</td><td>无法使用入侵拍摄功能，不影响其他功能。</td></tr>
 <tr><td>面部识别（Face ID）</td><td>用于在您查看加密内容、修改配置或解锁时验证使用者身份。验证由 iOS 系统完成，应用不获取也不存储您的面部数据。</td><td>无法使用 Face ID 解锁功能，但仍可使用独立密码解锁。</td></tr>
 <tr><td>添加到照片库（Photo Library Additions）</td><td>仅在您主动选择将处理结果写回系统相册时使用。</td><td>无法将结果保存回系统相册，不影响其他功能。</td></tr>
+<tr><td>App 跟踪透明度（ATT）</td><td>开启可选统计后，在有相应配置时由 iOS 请求许可，以衡量推广效果并关联设备上的功能和购买事件。</td><td>未允许时不启用友盟统计、性能监控、行为日志上报或 Apple Ads 归因。应用保护和会员服务仍可使用。</td></tr>
 </tbody>
 </table>
 <p>您可在系统设置中随时管理上述权限。除法律法规另有规定外，拒绝提供相关信息仅会使相应功能无法使用。</p>
@@ -144,7 +146,7 @@ footer a{color:inherit}
 <h2 id="zh-3">3. 我们收集与使用的个人信息</h2>
 <p>我们收集的信息用于：①保障产品的基础正常运行；②向您提供各项功能和服务；③优化、改善产品和服务；④保障用户的使用安全；⑤遵循法律法规与国家标准的规定。</p>
 <h3>3.1 为保障软件与服务的正常运行</h3>
-<p>应用会在您的设备本地读取必要的系统信息，例如硬件型号、操作系统版本号、软件版本号、网络接入方式及类型，用于本地功能判断与故障排查，以明确定位崩溃位置与异常行为。这些信息不会上传至我们的服务器。</p>
+<p>应用首次进入时可向配置服务发起不含业务载荷、安装标识或 Cookie 的联网请求。加载产品配置和政策文件、查询商品及同步会员状态，分别需要联系托管服务或 App Store。网络连接会向相应服务显示来源 IP。上述服务独立于可选统计。</p>
 <h3>3.2 您主动提供的信息</h3>
 <p>当您主动通过电子邮件向我们反馈意见或咨询问题时，我们会收到您邮件中的邮箱地址、反馈内容及您主动填写的联系方式，用于满足您的要求、提供相关产品或服务或实现反欺诈目的。请不要在反馈中填写密码或完整付款凭证。</p>
 <h3>3.3 收集与使用目的变更的处理</h3>
@@ -162,22 +164,27 @@ footer a{color:inherit}
 <li>用于维护软件及相关服务的安全稳定运行所必需的，例如发现、处置软件及相关服务的故障；</li>
 <li>法律法规规定的其他情形。</li>
 </ul>
-<h3>3.5 非个人信息的收集和使用</h3>
-<p>我们在必要的情况下收集无法与特定个体直接建立联系的数据，例如应用的本地运行日志、崩溃日志与功能使用统计。此类信息仅保存在您的设备本地，用于诊断性能问题与改进产品体验，不会与您的身份信息建立关联，也不会被用于广告投放。如果我们将非个人信息与个人信息结合使用，则在结合使用期间，此类信息将被视为个人信息。</p>
+<h3>3.5 可选统计、诊断与推广衡量</h3>
+<p>本应用仅在您开启「可选统计与诊断」、iOS 已允许此 App 跟踪且相应服务配置已开启时，才启动下列可选服务。这是本应用采用的启用条件。您可在应用内或系统设置撤回选择；对已启动的自动诊断，请按第 8.1 节退出并重新打开应用。</p>
+<ul>
+<li>友盟+ 移动统计处理功能操作、操作结果、开关状态及设备与应用信息。购买成功事件发送至业务日志服务。友盟还会自动监测崩溃、卡顿、启动、内存和页面性能，帮助我们排查故障。SDK 可处理设备与应用信息、设备标识（如 IDFV、SDK 生成的标识，以及系统授权和 SDK 配置允许且实际可用时的 IDFA）、网络状态、来源 IP、会话时间及性能诊断信息。开启归因结果上报时，App 还可能向友盟发送安装标识和归因信息。系统授权及 SDK 配置决定可获取的标识。我们未开启网络正文、网页桥接内容或应用日志采集。</li>
+<li>应用的业务日志发送到 logs.onlinedo.cn，可携带安装标识、系统提供的开发者标识 IDFV、事件时间与会话信息、操作类型和次数、开关状态、商品标识及购买入口。如同时开启推广衡量，还可能包含对应的广告系列信息，以统计哪些推广带来安装、功能使用和购买。</li>
+<li>Apple Ads／AdServices 广告归因用于衡量广告带来的安装、功能使用与购买。应用通过 Apple 的 AdServices 框架取得临时归因令牌，并经 HTTPS 将令牌发送至 Apple 归因接口 api-adservices.apple.com。令牌仅用于该次查询，不作为业务日志或友盟事件上报，也不保存在本机。Apple 可能返回是否归因、广告账户、广告系列、广告组、关键词及广告标识、转化类型、归因类型、国家或地区、广告版位和点击或展示时间；具体字段以 Apple 返回结果为准。归因结果保存在本机；在统计及归因均获得授权并启用时，结果可与安装标识、IDFV、功能操作或购买事件关联后发送至友盟或业务日志服务。撤回相关授权后，应用停止发起新的归因请求并清除本机保存的归因结果。</li>
+</ul>
 
 <h2 id="zh-4">4. Cookie 与同类技术</h2>
-<p>Cookie 和同类技术是互联网中的通用常用技术。「应用锁」是运行在 iOS 设备上的本地应用，不运行于浏览器环境，因此不使用 Cookie 或同类技术。应用仅使用 iOS 系统的偏好设置（UserDefaults）在本机保存少量功能开关状态，例如您是否已阅读本隐私政策。该类数据不包含任何身份信息，也不会离开您的设备。</p>
+<p>应用使用本机偏好设置保存隐私选择、配置和推广衡量结果。只有查询 Apple Ads 推广效果时，才临时使用 Apple 提供的令牌。访问托管页面或其他在线服务时，应同时参阅该服务的隐私说明。</p>
 
 <h2 id="zh-5">5. 信息的存储与保护</h2>
 <h3>5.1 存储地点</h3>
-<p>我们按照法律法规的规定，将境内收集的用户个人信息存储于中华人民共和国境内。「应用锁」的全部业务数据（包括加密后的文件、应用锁定配置、入侵拍摄影像、密码哈希与密钥材料）均存储于您设备本地的应用沙盒及系统加密存储区中；我们不设置自有的个人信息服务器，不在服务器端存储您的任何个人信息内容。目前我们不会将信息传输至境外；如果未来需要向境外传输，我们将遵循相关国家规定或征求您的同意。</p>
+<p>您的保险箱内容、应用选择、PIN 验证资料和密钥保存在本设备。第 3.5 节列出的可选数据会在满足授权条件后发送至对应服务，而非全部保留在设备上。Apple、友盟、GitHub 和阿里云等在线服务的处理地点依实际服务配置及其隐私政策而定。目前 chenzheng.club 使用中国内地以外的阿里云 ESA 节点；访问页面或下载配置时，请求和通常的网络连接信息可能由境外节点处理。保险箱内容不会因此上传至托管平台。</p>
 <h3>5.2 存储期限</h3>
-<p>我们仅为实现目的所必需的时间保留您的个人信息，例如您反馈意见时填写的邮箱信息。由于本地数据随应用存储于您的设备上，您卸载应用时相关数据即随之删除。</p>
+<p>我们仅在提供服务、处理反馈和履行法定义务所需期间内保留相关信息。删除本机副本或卸载应用不会自动删除已发送的统计数据。您可通过第 11 节的邮箱申请查阅或删除已发送的信息。</p>
 <h3>5.3 安全措施</h3>
 <p>我们非常重视您个人信息的安全，将努力采取合理的安全措施（包括技术方面和管理方面）保护您的个人信息，防止其被不当使用或未经授权访问、公开披露、使用、修改、损坏、丢失或泄漏。具体包括：</p>
 <ul>
-<li>安全设计以「数据不出机」为原则。加密后的文件与密钥材料保存在 iOS 系统的受保护存储区，并使用 iOS 数据保护机制（文件加密属性与钥匙串 Keychain）加以保护；查看或恢复内容需通过 Face ID / Touch ID 或独立密码校验。</li>
-<li>应用内不接入任何第三方 SDK、广告平台或统计分析服务，从源头降低了数据被第三方获取的可能性。</li>
+<li>保护的私密内容留在设备上。加密后的文件与密钥材料保存在 iOS 系统的受保护存储区，并使用 iOS 数据保护机制（文件加密属性与钥匙串 Keychain）加以保护；查看或恢复内容需通过 Face ID / Touch ID 或独立密码校验。</li>
+<li>可选统计需您授权。业务日志使用 HTTPS 传输，友盟上报启用 SDK 加密。统计事件不含保险箱内容或所选应用清单。</li>
 <li>我们制定应急处理预案，一旦发生用户信息安全事件，将立即启动应急预案，按法律法规要求及时告知您事件基本情况、影响范围、已采取与将采取的处置措施、自助防范建议及补救措施，并按监管要求上报处置情况。</li>
 </ul>
 <p>请您理解，由于技术的限制以及可能存在的各种恶意手段，在互联网行业即便竭尽所能加强安全措施，也无法始终保证信息百分之百的安全。我们强烈建议您采取积极措施保护个人信息安全，包括但不限于不将自己的密码等个人信息透露给他人。同时请注意，本政策提供的保护措施仅适用于「应用锁」软件及相关服务；一旦您离开「应用锁」，浏览或使用其他网站、服务及内容资源，我们没有能力及义务保护您在其他软件、网站提交的任何个人信息。</p>
@@ -189,29 +196,47 @@ footer a{color:inherit}
 <li>经您明确授权同意，我们只与第三方共享实现目的所必要的信息。若第三方需超出前述授权范围使用个人信息，将再次征求您的同意。</li>
 <li>我们对与之共享您个人信息的公司、组织和个人签署严格的保密协议，并对其数据安全能力与环境进行评估，要求其以不低于本隐私政策要求的保密和安全措施处理相关信息。</li>
 </ul>
-<p>「应用锁」的隐私数据全部存储于您的设备本地，不存在向外部共享的技术路径。除法律法规另有规定外，我们不向任何第三方提供您的个人信息。</p>
+<p>用于应用保护的私密内容保存在本机。对外传输的可选数据及其接收方列于第 3.5 节和第 7 节。</p>
 <h3>6.2 转让</h3>
 <p>我们不会将您的个人信息转让给任何公司、组织和个人。唯一可能涉及您主动提供信息的情形是您通过电子邮件向我们发送的反馈或咨询内容，该内容经电子邮件通道发送至我们的邮箱，用于处理您的请求。如涉及合并、收购或破产清算而需要转让个人信息时，我们会要求新的持有者继续受本隐私政策约束，否则将要求其重新向您征求授权同意。</p>
 <h3>6.3 公开披露</h3>
 <p>我们仅会在以下情况下公开披露您的个人信息：获得您明确同意后；基于法律、法律程序、诉讼或政府主管部门强制性要求；以及在必须公开披露时，我们会事先告知您公开披露的目的与信息类型，并在征得您的明确同意后进行披露。</p>
 
-<h2 id="zh-7">7. 第三方服务</h2>
-<p>「应用锁」的 App 本身不接入任何第三方 SDK。以下第三方仅在您使用相关服务或访问官网时介入，其数据处理适用各自的政策：</p>
+<h2 id="zh-7">7. 第三方 SDK、广告归因与其他服务</h2>
+<p>下列服务按照所述目的及启用条件处理信息。友盟统计、性能诊断、业务日志和 Apple Ads 归因均受第 3.5 节的授权条件约束；拒绝或撤回可选授权不影响应用保护、商品查询、购买或恢复会员。</p>
+<h3>7.1 友盟移动统计 SDK（U-App）及应用性能监控（U-APM）</h3>
+<table><tbody>
+<tr><th scope="row" style="width:7em">提供方</th><td>友盟同欣（北京）科技有限公司。</td></tr>
+<tr><th scope="row" style="width:7em">使用目的</th><td>统计应用活跃度、功能操作及操作结果，分析使用情况、崩溃、卡顿、启动、内存和页面性能，以改善产品体验与运行稳定性。</td></tr>
+<tr><th scope="row" style="width:7em">信息范围</th><td>设备及应用信息、设备标识（IDFV、SDK 生成的标识，以及系统授权和 SDK 配置允许且实际可用时的 IDFA）、网络状态、来源 IP、启动和会话时间、功能事件、崩溃堆栈及性能诊断信息。启用归因结果上报时，还可能接收第 3.5 节所述安装标识及广告归因结果。</td></tr>
+<tr><th scope="row" style="width:7em">处理与启用</th><td>在本应用的可选统计和系统跟踪授权均允许、相应配置启用后，由 SDK 在应用运行和发生诊断事件时采集并加密传输至友盟。未开启网络正文、网页桥接内容或应用日志采集；未启用友盟 SDK 自身的 Apple Search Ads／SKAdNetwork 归因。</td></tr>
+<tr><th scope="row" style="width:7em">关闭与政策</th><td>可按第 8.1 节关闭。已启动的自动崩溃与性能监控需退出并重新打开应用才会完全停止。<a href="https://www.umeng.com/page/policy">友盟+ 隐私政策</a>。</td></tr>
+</tbody></table>
+<h3>7.2 Apple Ads／AdServices 广告归因</h3>
+<table><tbody>
+<tr><th scope="row" style="width:7em">提供方</th><td>Apple。此服务通过 iOS 的 AdServices 框架及 Apple 归因接口提供。</td></tr>
+<tr><th scope="row" style="width:7em">使用目的</th><td>识别 Apple Ads 推广带来的安装及转化，衡量相应功能使用和购买效果。</td></tr>
+<tr><th scope="row" style="width:7em">信息与接收方</th><td>临时归因令牌仅发送至 Apple；Apple 返回第 3.5 节列明的广告归因字段。应用不向该归因接口发送照片、视频、联系人、笔记内容或所选应用清单。</td></tr>
+<tr><th scope="row" style="width:7em">结果使用</th><td>结果保存在本机；仅在统计及归因同时获准并启用时，可能与安装标识、IDFV 和功能或购买事件关联后发送至友盟或 logs.onlinedo.cn。临时令牌不会发送至这些服务。</td></tr>
+<tr><th scope="row" style="width:7em">关闭与政策</th><td>本应用在可选授权、系统跟踪许可和归因配置均允许时才发起查询。撤回授权会停止新查询并清除本机归因结果。参阅 <a href="https://www.apple.com/legal/privacy/">Apple 隐私政策</a>、<a href="https://www.apple.com/legal/privacy/data/zh-cn/apple-advertising/">Apple 广告与隐私</a>。</td></tr>
+</tbody></table>
+<h3>7.3 业务日志、购买与页面托管</h3>
 <ul>
-<li>Apple / App Store：商品、购买、恢复和订阅管理，适用 <a href="https://www.apple.com/legal/privacy/">Apple 隐私政策</a>。</li>
-<li>GitHub Pages：托管官网、政策、加密配置和部分素材，访问时可能产生服务方的网络访问日志，适用 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隐私声明</a>。</li>
+<li>业务日志服务（logs.onlinedo.cn）用于统计功能操作和购买结果，接收第 3.5 节列明的事件、设备与安装标识及获准使用的广告归因字段，通过 HTTPS 传输；不接收保险箱文件、联系人或笔记正文。</li>
+<li>Apple／App Store 通过 StoreKit 提供商品、支付、订阅和恢复购买服务，适用 <a href="https://www.apple.com/legal/privacy/">Apple 隐私政策</a>。</li>
+<li>GitHub Pages 和阿里云 ESA（chenzheng.club）托管官网、隐私政策、用户协议及产品配置。提供访问、文件分发及安全防护时，托管服务可接收来源 IP、请求地址、时间、浏览器或系统信息等通常的网络连接信息。访问这些文件不代表开启可选统计。参阅 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隐私声明</a>、<a href="https://terms.aliyun.com/legal-agreement/terms/suit_bu1_ali_cloud/suit_bu1_ali_cloud202107091605_49213_4_12_19291.html">阿里云隐私权政策</a>。</li>
 </ul>
-<p>第三方自行处理的数据及保存安排以其政策为准。我们不会将您的个人信息或本地业务数据出售给数据经纪商。</p>
+<p>第三方独立处理信息的规则及保留安排以其政策为准。我们不会出售您的个人信息；统计和归因数据不包含保险箱内容或所选应用清单。您可按第 11 节联系我们申请查阅或删除已发送的信息。</p>
 
 <h2 id="zh-8">8. 您的权利</h2>
 <h3>8.1 撤回授权同意</h3>
-<p>您可以随时在系统设置中更改对「应用锁」的授权同意。当您收回同意后，我们将不再处理相应的个人信息；但收回同意的决定不影响此前基于您的授权而开展的个人信息处理。</p>
+<p>您可在「设置 → 关于与隐私说明」关闭「可选统计与诊断」，或从 iOS「设置 → 隐私与安全性 → 跟踪」撤回系统许可。关闭任一项后，应用停止发起新的统计事件、业务日志和归因请求。已启动的友盟自动崩溃与性能监控须完全退出并重新打开应用才会停止。应用保护、商品查询和会员权益继续工作。您也可联系我们处理已发送数据的查阅或删除请求。</p>
 <h3>8.2 删除</h3>
 <p>您可以在「应用锁」中删除您的文件信息和其他数据。卸载 iOS 设备上的「应用锁」App 即会连同全部本地数据一并移除；若您的文件已从系统相册删除，也可通过系统「照片」App 的「最近删除」进行恢复。</p>
 <h3>8.3 更正</h3>
 <p>您可以在应用内修改应用锁定配置、修改独立密码，或删除已加密的文件与相关记录。</p>
 <h3>8.4 访问隐私政策</h3>
-<p>您可以在应用内进入「设置」-「隐私政策」查看本隐私政策的全部内容。</p>
+<p>您可从应用内「设置 → 关于与隐私说明 → 查看隐私政策」或首次可选统计提示打开本政策。查看政策不会开启统计。</p>
 <h3>8.5 停止运营时的告知</h3>
 <p>如我们停止运营，将及时停止收集您个人信息的活动，以逐一送达或公告的形式通知您，并对所持有的您的个人信息进行删除或匿名化处理。</p>
 
@@ -230,13 +255,172 @@ footer a{color:inherit}
 <p>1. 为保障「应用锁」能实现与安全稳定运行，我们将根据实际业务场景申请或使用操作系统的相关权限。</p>
 <p>2. 为保障您的知情权，我们通过上表展示产品可能申请、使用的相关操作系统权限，您可以根据实际需要对相关权限进行管理。</p>
 <p>3. 根据产品升级，申请、使用权限的类型与目的会随产品功能变动，我们将及时调整列表以确保您及时获悉权限的申请与使用情况。</p>
-<p>4. 请您知悉，「应用锁」未接入任何第三方 SDK，全部权限均由本应用直接申请，不存在第三方插件额外申请权限的情形。</p>
+<p>4. 屏幕使用时间等功能权限和跟踪许可均由 iOS 独立管理。拒绝可选统计或跟踪不影响本机保护和购买、恢复会员。</p>
+</section>
+
+<!-- ======================= 繁體中文 ======================= -->
+<section class="doc" id="doc-zh-TW" data-doc="zh-TW" lang="zh-TW">
+<h1>「應用鎖」隱私權政策</h1>
+<p>更新日期：2026年12月11日。開發者：chenzhengsoft；聯絡郵箱：<a href="mailto:chenzhengsoft@outlook.com">chenzhengsoft@outlook.com</a>。</p>
+
+<nav class="toc" aria-label="目錄">
+  <p class="toc-t">目錄 / Contents</p>
+  <ul>
+    <li><a href="#zh-TW-1">1. 應用與帳號</a></li>
+    <li><a href="#zh-TW-2">2. 儲存在裝置上的內容與權限</a></li>
+    <li><a href="#zh-TW-3">3. 我們收集與使用的個人資訊</a></li>
+    <li><a href="#zh-TW-4">4. Cookie 與同類技術</a></li>
+    <li><a href="#zh-TW-5">5. 資訊的儲存與保護</a></li>
+    <li><a href="#zh-TW-6">6. 共享、轉讓與公開披露</a></li>
+    <li><a href="#zh-TW-7">7. 第三方 SDK 與廣告歸因</a></li>
+    <li><a href="#zh-TW-8">8. 您的權利</a></li>
+    <li><a href="#zh-TW-9">9. 未成年人個人資訊</a></li>
+    <li><a href="#zh-TW-10">10. 政策更新</a></li>
+    <li><a href="#zh-TW-11">11. 如何聯絡我們</a></li>
+    <li><a href="#zh-TW-annex">附件一：權限申請與使用說明</a></li>
+  </ul>
+</nav>
+
+<h2 id="zh-TW-1">1. 應用與帳號</h2>
+<p>應用鎖在本機執行應用鎖定、隱藏和私密空間加密。產品配置、App Store 會員服務與您選擇開啟的統計、診斷及推廣衡量會使用網路。</p>
+<p>「應用鎖」不設帳號體系，也不要求您填寫手機號、郵箱等身份資訊。商品、購買、恢復與訂閱由 Apple 與 App Store 管理，我們不會獲得您的 Apple 帳戶密碼、銀行卡號或完整付款憑證。</p>
+<p>當您使用某些功能時，我們會在獲得您同意後訪問必要的系統權限。這些權限用於特定功能，拒絕授權只會使該功能無法使用，不影響您正常使用「應用鎖」的其他功能。</p>
+
+<h2 id="zh-TW-2">2. 儲存在裝置上的內容與權限</h2>
+<p>應用選擇、PIN 驗證資料、金鑰、私密檔案、聯絡人、筆記和入侵拍攝影像儲存在本機。以下統計事件描述功能操作，不包含所選應用清單、相片、筆記、聯絡人的姓名或號碼。</p>
+<p>「應用鎖」申請或使用的系統權限如下，權限型別與用途會隨產品功能升級而調整，我們會及時更新本列表：</p>
+<table>
+<thead><tr><th>系統權限</th><th>使用場景與目的</th><th>拒絕提供的後果</th></tr></thead>
+<tbody>
+<tr><td>螢幕使用時間 / 家庭控制（Screen Time / Family Controls）</td><td>用於應用上鎖、應用隱藏與防翻看功能，在您指定的時機限制或隱藏目標應用。該權限由 iOS 系統統一管理，應用無法讀取其他應用中的內容、帳號或資料，也不會向伺服器上報被管理應用的清單。</td><td>無法使用應用上鎖、應用隱藏與防翻看功能，不影響檔案加密隱藏等其他功能。</td></tr>
+<tr><td>照片庫（讀取您選擇的照片與影片）</td><td>用於檔案加密隱藏功能，將您主動選擇的照片與影片加密儲存至應用私有區域；匯入完成後按預設設計刪除系統相簿中的原檔案（可從系統「照片」App 的「最近刪除」中恢復）。</td><td>無法使用檔案加密隱藏功能，不影響其他功能。</td></tr>
+<tr><td>相機</td><td>用於入侵拍攝功能，在檢測到未經授權的拍攝嘗試時記錄影像並向您展示警示資訊。所拍攝圖片僅儲存在本機。</td><td>無法使用入侵拍攝功能，不影響其他功能。</td></tr>
+<tr><td>面部識別（Face ID）</td><td>用於在您檢視加密內容、修改配置或解鎖時驗證使用者身份。驗證由 iOS 系統完成，應用不獲取也不儲存您的面部資料。</td><td>無法使用 Face ID 解鎖功能，但仍可使用獨立密碼解鎖。</td></tr>
+<tr><td>新增到照片庫（Photo Library Additions）</td><td>僅在您主動選擇將處理結果寫回系統相簿時使用。</td><td>無法將結果儲存回系統相簿，不影響其他功能。</td></tr>
+<tr><td>App 追蹤透明度（ATT）</td><td>開啟可選統計後，在有相應配置時由 iOS 請求許可，以衡量推廣效果並關聯裝置上的功能和購買事件。</td><td>未允許時不啟用友盟統計、效能監控、行為日誌上報或 Apple Ads 歸因。應用保護和會員服務仍可使用。</td></tr>
+</tbody>
+</table>
+<p>您可在系統設定中隨時管理上述權限。除法律法規另有規定外，拒絕提供相關資訊僅會使相應功能無法使用。</p>
+
+<h2 id="zh-TW-3">3. 我們收集與使用的個人資訊</h2>
+<p>我們收集的資訊用於：①保障產品的基礎正常執行；②向您提供各項功能和服務；③最佳化、改善產品和服務；④保障使用者的使用安全；⑤遵循法律法規與國家標準的規定。</p>
+<h3>3.1 為保障軟體與服務的正常執行</h3>
+<p>應用首次進入時可向配置服務發起不含業務載荷、安裝標識或 Cookie 的聯網請求。載入產品配置和政策檔案、查詢商品及同步會員狀態，分別需要聯絡託管服務或 App Store。網路連線會向相應服務顯示來源 IP。上述服務獨立於可選統計。</p>
+<h3>3.2 您主動提供的資訊</h3>
+<p>當您主動透過電子郵件向我們反饋意見或諮詢問題時，我們會收到您郵件中的郵箱地址、反饋內容及您主動填寫的聯絡方式，用於滿足您的要求、提供相關產品或服務或實現反欺詐目的。請不要在反饋中填寫密碼或完整付款憑證。</p>
+<h3>3.3 收集與使用目的變更的處理</h3>
+<p>隨著業務發展，「應用鎖」的功能與服務可能調整變化。原則上，當新功能或服務與舊功能等場景相關時，收集與使用的個人資訊將與原處理目的具有直接或合理關聯；在與原目的無直接或合理關聯的場景下，我們會再次進行告知並徵得您的同意。</p>
+<h3>3.4 依法豁免徵得同意的情形</h3>
+<p>根據法律法規和/或相關國家標準，在下列情形中收集和使用您的個人資訊無需徵得您的授權同意：</p>
+<ul>
+<li>與國家安全、國防安全直接相關的；</li>
+<li>與公共安全、公共衛生、重大公共利益直接相關的；</li>
+<li>與犯罪偵查、起訴、審判和判決執行等直接相關的；</li>
+<li>出於維護個人資訊主體或其他個人的生命、財產等重大合法權益但又很難得到本人同意的；</li>
+<li>所收集的您的資訊是您自行向社會公眾公開的；</li>
+<li>從合法公開披露的資訊中收集的您的資訊，如合法的新聞報道、政府資訊公開等渠道；</li>
+<li>根據您的要求籤訂和履行合同所必需的；</li>
+<li>用於維護軟體及相關服務的安全穩定執行所必需的，例如發現、處置軟體及相關服務的故障；</li>
+<li>法律法規規定的其他情形。</li>
+</ul>
+<h3>3.5 可選統計、診斷與推廣衡量</h3>
+<p>本應用僅在您開啟「選用統計與診斷」、iOS 已允許此 App 追蹤且相應服務配置已開啟時，才啟動下列可選服務。這是本應用採用的啟用條件。您可在應用內或系統設定撤回選擇；對已啟動的自動診斷，請按第 8.1 節退出並重新開啟應用。</p>
+<ul>
+<li>友盟+ 移動統計處理功能操作、操作結果、開關狀態及裝置與應用資訊。購買成功事件傳送至業務日誌服務。友盟還會自動監測崩潰、卡頓、啟動、記憶體和頁面效能，幫助我們排查故障。SDK 可處理裝置與應用資訊、裝置標識（如 IDFV、SDK 生成的標識，以及系統授權和 SDK 配置允許且實際可用時的 IDFA）、網路狀態、來源 IP、會話時間及效能診斷資訊。開啟歸因結果上報時，App 還可能向友盟傳送安裝標識和歸因資訊。系統授權及 SDK 配置決定可獲取的標識。我們未開啟網路正文、網頁橋接內容或應用日誌採集。</li>
+<li>應用的業務日誌傳送到 logs.onlinedo.cn，可攜帶安裝標識、系統提供的開發者標識 IDFV、事件時間與會話資訊、操作型別和次數、開關狀態、商品標識及購買入口。如同時開啟推廣衡量，還可能包含對應的廣告系列資訊，以統計哪些推廣帶來安裝、功能使用和購買。</li>
+<li>Apple Ads／AdServices 廣告歸因用於衡量廣告帶來的安裝、功能使用與購買。應用透過 Apple 的 AdServices 框架取得臨時歸因令牌，並經 HTTPS 將令牌傳送至 Apple 歸因介面 api-adservices.apple.com。令牌僅用於該次查詢，不作為業務日誌或友盟事件上報，也不儲存在本機。Apple 可能返回是否歸因、廣告帳戶、廣告系列、廣告組、關鍵詞及廣告標識、轉化型別、歸因型別、國家或地區、廣告版位和點選或展示時間；具體欄位以 Apple 返回結果為準。歸因結果儲存在本機；在統計及歸因均獲得授權並啟用時，結果可與安裝標識、IDFV、功能操作或購買事件關聯後傳送至友盟或業務日誌服務。撤回相關授權後，應用停止發起新的歸因請求並清除本機儲存的歸因結果。</li>
+</ul>
+
+<h2 id="zh-TW-4">4. Cookie 與同類技術</h2>
+<p>應用使用本機偏好設定儲存隱私選擇、配置和推廣衡量結果。只有查詢 Apple Ads 推廣效果時，才臨時使用 Apple 提供的令牌。訪問託管頁面或其他線上服務時，應同時參閱該服務的隱私說明。</p>
+
+<h2 id="zh-TW-5">5. 資訊的儲存與保護</h2>
+<h3>5.1 儲存地點</h3>
+<p>您的保險箱內容、應用選擇、PIN 驗證資料和金鑰儲存在本裝置。第 3.5 節列出的可選資料會在滿足授權條件後傳送至對應服務，而非全部保留在裝置上。Apple、友盟、GitHub 和阿里雲等線上服務的處理地點依實際服務配置及其隱私權政策而定。目前 chenzheng.club 使用中國內地以外的阿里雲 ESA 節點；訪問頁面或下載配置時，請求和通常的網路連線資訊可能由境外節點處理。保險箱內容不會因此上傳至託管平臺。</p>
+<h3>5.2 儲存期限</h3>
+<p>我們僅在提供服務、處理反饋和履行法定義務所需期間內保留相關資訊。刪除本機副本或解除安裝應用不會自動刪除已傳送的統計資料。您可透過第 11 節的郵箱申請查閱或刪除已傳送的資訊。</p>
+<h3>5.3 安全措施</h3>
+<p>我們非常重視您個人資訊的安全，將努力採取合理的安全措施（包括技術方面和管理方面）保護您的個人資訊，防止其被不當使用或未經授權訪問、公開披露、使用、修改、損壞、丟失或洩漏。具體包括：</p>
+<ul>
+<li>保護的私密內容留在裝置上。加密後的檔案與金鑰材料儲存在 iOS 系統的受保護儲存區，並使用 iOS 資料保護機制（檔案加密屬性與鑰匙串 Keychain）加以保護；檢視或恢復內容需透過 Face ID / Touch ID 或獨立密碼校驗。</li>
+<li>可選統計需您授權。業務日誌使用 HTTPS 傳輸，友盟上報啟用 SDK 加密。統計事件不含保險箱內容或所選應用清單。</li>
+<li>我們制定應急處理預案，一旦發生使用者資訊保安事件，將立即啟動應急預案，按法律法規要求及時告知您事件基本情況、影響範圍、已採取與將採取的處置措施、自助防範建議及補救措施，並按監管要求上報處置情況。</li>
+</ul>
+<p>請您理解，由於技術的限制以及可能存在的各種惡意手段，在網際網路行業即便竭盡所能加強安全措施，也無法始終保證資訊百分之百的安全。我們強烈建議您採取積極措施保護個人資訊保安，包括但不限於不將自己的密碼等個人資訊透露給他人。同時請注意，本政策提供的保護措施僅適用於「應用鎖」軟體及相關服務；一旦您離開「應用鎖」，瀏覽或使用其他網站、服務及內容資源，我們沒有能力及義務保護您在其他軟體、網站提交的任何個人資訊。</p>
+
+<h2 id="zh-TW-6">6. 共享、轉讓與公開披露</h2>
+<h3>6.1 共享</h3>
+<p>我們不會向其他任何公司、組織和個人分享您的個人資訊，但以下情況除外：</p>
+<ul>
+<li>經您明確授權同意，我們只與第三方共享實現目的所必要的資訊。若第三方需超出前述授權範圍使用個人資訊，將再次徵求您的同意。</li>
+<li>我們對與之共享您個人資訊的公司、組織和個人簽署嚴格的保密協議，並對其資料安全能力與環境進行評估，要求其以不低於本隱私權政策要求的保密和安全措施處理相關資訊。</li>
+</ul>
+<p>用於應用保護的私密內容儲存在本機。對外傳輸的可選資料及其接收方列於第 3.5 節和第 7 節。</p>
+<h3>6.2 轉讓</h3>
+<p>我們不會將您的個人資訊轉讓給任何公司、組織和個人。唯一可能涉及您主動提供資訊的情形是您透過電子郵件向我們傳送的反饋或諮詢內容，該內容經電子郵件通道傳送至我們的郵箱，用於處理您的請求。如涉及合併、收購或破產清算而需要轉讓個人資訊時，我們會要求新的持有者繼續受本隱私權政策約束，否則將要求其重新向您徵求授權同意。</p>
+<h3>6.3 公開披露</h3>
+<p>我們僅會在以下情況下公開披露您的個人資訊：獲得您明確同意後；基於法律、法律程式、訴訟或政府主管部門強制性要求；以及在必須公開披露時，我們會事先告知您公開披露的目的與資訊型別，並在徵得您的明確同意後進行披露。</p>
+
+<h2 id="zh-TW-7">7. 第三方 SDK、廣告歸因與其他服務</h2>
+<p>下列服務按照所述目的及啟用條件處理資訊。友盟統計、效能診斷、業務日誌和 Apple Ads 歸因均受第 3.5 節的授權條件約束；拒絕或撤回可選授權不影響應用保護、商品查詢、購買或恢復會員。</p>
+<h3>7.1 友盟移動統計 SDK（U-App）及應用效能監控（U-APM）</h3>
+<table><tbody>
+<tr><th scope="row" style="width:7em">提供方</th><td>友盟同欣（北京）科技有限公司。</td></tr>
+<tr><th scope="row" style="width:7em">使用目的</th><td>統計應用活躍度、功能操作及操作結果，分析使用情況、崩潰、卡頓、啟動、記憶體和頁面效能，以改善產品體驗與執行穩定性。</td></tr>
+<tr><th scope="row" style="width:7em">資訊範圍</th><td>裝置及應用資訊、裝置標識（IDFV、SDK 生成的標識，以及系統授權和 SDK 配置允許且實際可用時的 IDFA）、網路狀態、來源 IP、啟動和會話時間、功能事件、崩潰堆疊及效能診斷資訊。啟用歸因結果上報時，還可能接收第 3.5 節所述安裝標識及廣告歸因結果。</td></tr>
+<tr><th scope="row" style="width:7em">處理與啟用</th><td>在本應用的可選統計和系統追蹤授權均允許、相應配置啟用後，由 SDK 在應用執行和發生診斷事件時採集並加密傳輸至友盟。未開啟網路正文、網頁橋接內容或應用日誌採集；未啟用友盟 SDK 自身的 Apple Search Ads／SKAdNetwork 歸因。</td></tr>
+<tr><th scope="row" style="width:7em">關閉與政策</th><td>可按第 8.1 節關閉。已啟動的自動崩潰與效能監控需退出並重新開啟應用才會完全停止。<a href="https://www.umeng.com/page/policy">友盟+ 隱私權政策</a>。</td></tr>
+</tbody></table>
+<h3>7.2 Apple Ads／AdServices 廣告歸因</h3>
+<table><tbody>
+<tr><th scope="row" style="width:7em">提供方</th><td>Apple。此服務透過 iOS 的 AdServices 框架及 Apple 歸因介面提供。</td></tr>
+<tr><th scope="row" style="width:7em">使用目的</th><td>識別 Apple Ads 推廣帶來的安裝及轉化，衡量相應功能使用和購買效果。</td></tr>
+<tr><th scope="row" style="width:7em">資訊與接收方</th><td>臨時歸因令牌僅傳送至 Apple；Apple 返回第 3.5 節列明的廣告歸因欄位。應用不向該歸因介面傳送照片、影片、聯絡人、筆記內容或所選應用清單。</td></tr>
+<tr><th scope="row" style="width:7em">結果使用</th><td>結果儲存在本機；僅在統計及歸因同時獲准並啟用時，可能與安裝標識、IDFV 和功能或購買事件關聯後傳送至友盟或 logs.onlinedo.cn。臨時令牌不會傳送至這些服務。</td></tr>
+<tr><th scope="row" style="width:7em">關閉與政策</th><td>本應用在可選授權、系統追蹤許可和歸因配置均允許時才發起查詢。撤回授權會停止新查詢並清除本機歸因結果。參閱 <a href="https://www.apple.com/legal/privacy/">Apple 隱私權政策</a>、<a href="https://www.apple.com/legal/privacy/data/zh-cn/apple-advertising/">Apple 廣告與隱私</a>。</td></tr>
+</tbody></table>
+<h3>7.3 業務日誌、購買與頁面託管</h3>
+<ul>
+<li>業務日誌服務（logs.onlinedo.cn）用於統計功能操作和購買結果，接收第 3.5 節列明的事件、裝置與安裝標識及獲准使用的廣告歸因欄位，透過 HTTPS 傳輸；不接收保險箱檔案、聯絡人或筆記正文。</li>
+<li>Apple／App Store 透過 StoreKit 提供商品、支付、訂閱和恢復購買服務，適用 <a href="https://www.apple.com/legal/privacy/">Apple 隱私權政策</a>。</li>
+<li>GitHub Pages 和阿里雲 ESA（chenzheng.club）託管官網、隱私權政策、使用者協議及產品配置。提供訪問、檔案分發及安全防護時，託管服務可接收來源 IP、請求地址、時間、瀏覽器或系統資訊等通常的網路連線資訊。訪問這些檔案不代表開啟可選統計。參閱 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隱私宣告</a>、<a href="https://terms.aliyun.com/legal-agreement/terms/suit_bu1_ali_cloud/suit_bu1_ali_cloud202107091605_49213_4_12_19291.html">阿里雲隱私權政策</a>。</li>
+</ul>
+<p>第三方獨立處理資訊的規則及保留安排以其政策為準。我們不會出售您的個人資訊；統計和歸因資料不包含保險箱內容或所選應用清單。您可按第 11 節聯絡我們申請查閱或刪除已傳送的資訊。</p>
+
+<h2 id="zh-TW-8">8. 您的權利</h2>
+<h3>8.1 撤回授權同意</h3>
+<p>您可在「設定 → 關於與隱私說明」關閉「選用統計與診斷」，或從 iOS「設定 → 隱私權與安全性 → 追蹤」撤回系統許可。關閉任一項後，應用停止發起新的統計事件、業務日誌和歸因請求。已啟動的友盟自動崩潰與效能監控須完全退出並重新開啟應用才會停止。應用保護、商品查詢和會員權益繼續工作。您也可聯絡我們處理已傳送資料的查閱或刪除請求。</p>
+<h3>8.2 刪除</h3>
+<p>您可以在「應用鎖」中刪除您的檔案資訊和其他資料。解除安裝 iOS 裝置上的「應用鎖」App 即會連同全部本地資料一併移除；若您的檔案已從系統相簿刪除，也可透過系統「照片」App 的「最近刪除」進行恢復。</p>
+<h3>8.3 更正</h3>
+<p>您可以在應用內修改應用鎖定配置、修改獨立密碼，或刪除已加密的檔案與相關記錄。</p>
+<h3>8.4 訪問隱私權政策</h3>
+<p>您可從應用內「設定 → 關於與隱私說明 → 檢視隱私權政策」或首次可選統計提示開啟本政策。檢視政策不會開啟統計。</p>
+<h3>8.5 停止運營時的告知</h3>
+<p>如我們停止運營，將及時停止收集您個人資訊的活動，以逐一送達或公告的形式通知您，並對所持有的您的個人資訊進行刪除或匿名化處理。</p>
+
+<h2 id="zh-TW-9">9. 未成年人個人資訊</h2>
+<p>我們非常重視對未成年人個人資訊的保護。根據相關法律法規的規定，若您是 18 週歲以下的未成年人，在使用「應用鎖」服務前，應事先取得家長或法定監護人的書面同意。</p>
+<p>我們根據國家相關法律法規保護未成年人的個人資訊，只會在法律允許、父母或其他監護人明確同意或保護未成年人所必要的情況下收集、使用、共享或披露未成年人的個人資訊；如果我們發現在未事先獲得可證實的父母同意的情況下收集了未成年人的個人資訊，則會設法儘快刪除相關資訊。</p>
+
+<h2 id="zh-TW-10">10. 政策更新</h2>
+<p>我們可能會適時對本隱私權政策進行修訂。當條款發生變更時，我們會在應用版本更新時以提示的形式向您展示變更後的隱私權政策。請您注意，只有在您確認後，我們才會按照更新後的隱私權政策收集、使用、儲存您的個人資訊。</p>
+
+<h2 id="zh-TW-11">11. 如何聯絡我們</h2>
+<p>當您有任何疑問、投訴、建議，或涉及未成年人個人資訊等問題時，請透過反饋郵箱 <a href="mailto:chenzhengsoft@outlook.com">chenzhengsoft@outlook.com</a> 與我們聯絡。我們將盡快稽核所涉問題，並在驗證您的使用者身份後的十五個工作日內予以回覆。</p>
+<p>本政策版權歸開發者所有，開發者保留一切解釋和修改的權利。</p>
+
+<h2 id="zh-TW-annex">附件一：「應用鎖」權限申請與使用情況說明</h2>
+<p>1. 為保障「應用鎖」能實現與安全穩定執行，我們將根據實際業務場景申請或使用作業系統的相關權限。</p>
+<p>2. 為保障您的知情權，我們透過上表展示產品可能申請、使用的相關作業系統權限，您可以根據實際需要對相關權限進行管理。</p>
+<p>3. 根據產品升級，申請、使用權限的型別與目的會隨產品功能變動，我們將及時調整列表以確保您及時獲悉權限的申請與使用情況。</p>
+<p>4. 螢幕使用時間等功能權限和追蹤許可均由 iOS 獨立管理。拒絕可選統計或追蹤不影響本機保護和購買、恢復會員。</p>
 </section>
 
 <!-- ======================= English ======================= -->
 <section class="doc" id="doc-en" data-doc="en" lang="en">
 <h1>"App Lock" Privacy Policy</h1>
-<p>Updated November 20, 2026. Developer: chenzhengsoft. Contact: <a href="mailto:chenzhengsoft@outlook.com">chenzhengsoft@outlook.com</a>.</p>
+<p>Updated December 11, 2026. Developer: chenzhengsoft. Contact: <a href="mailto:chenzhengsoft@outlook.com">chenzhengsoft@outlook.com</a>.</p>
 
 <nav class="toc" aria-label="Contents">
   <p class="toc-t">Contents</p>
@@ -247,7 +431,7 @@ footer a{color:inherit}
     <li><a href="#en-4">4. Cookies and similar technologies</a></li>
     <li><a href="#en-5">5. Storage and protection of information</a></li>
     <li><a href="#en-6">6. Sharing, transfer and public disclosure</a></li>
-    <li><a href="#en-7">7. Service providers</a></li>
+    <li><a href="#en-7">7. SDKs and advertising attribution</a></li>
     <li><a href="#en-8">8. Your rights</a></li>
     <li><a href="#en-9">9. Personal information of minors</a></li>
     <li><a href="#en-10">10. Updates to this policy</a></li>
@@ -257,12 +441,12 @@ footer a{color:inherit}
 </nav>
 
 <h2 id="en-1">1. The app and accounts</h2>
-<p>"App Lock" provides app locking, app hiding and encrypted file hiding. Its design principle is <span class="ph">data stays on your device</span>: all business logic runs locally, and data is stored in the app's sandbox and the system-protected encrypted storage area on your device.</p>
+<p>App Lock locks and hides apps and encrypts private items on your device. Product configuration, App Store membership services and optional analytics, diagnostics and advertising measurement use the network.</p>
 <p>The app has no account system and does not require a phone number, email address or other identifying information. Products, purchases, restoration and subscriptions are managed by Apple and the App Store. We do not receive your Apple account password, card number or full payment credentials.</p>
 <p>When you use certain features, we access necessary system permissions after obtaining your consent. These permissions serve specific features; declining them only disables the relevant feature and does not affect your normal use of the other features of "App Lock".</p>
 
 <h2 id="en-2">2. On-device content and permissions</h2>
-<p>Your app-locking configurations, standalone password and password hash, encrypted files, intrusion-capture images and feature toggles are stored in the app's private area on your device. They are never uploaded to our servers, and we operate no personal-information server of our own.</p>
+<p>App selections, PIN verification data, encryption keys, vault files, private contacts, notes and intrusion photos stay on your device. Feature events describe actions and exclude your app list, photos, notes, contact names and phone numbers.</p>
 <p>"App Lock" requests or uses the following system permissions. The types and purposes of permissions may change as the product upgrades, and we will update this list accordingly:</p>
 <table>
 <thead><tr><th>System permission</th><th>Scenario and purpose</th><th>Consequence of declining</th></tr></thead>
@@ -272,6 +456,7 @@ footer a{color:inherit}
 <tr><td>Camera</td><td>Used by intrusion capture to record an image and show you a warning when an unauthorized capture attempt is detected. Captured images stay on your device.</td><td>Intrusion capture is unavailable; other features are unaffected.</td></tr>
 <tr><td>Face ID</td><td>Used to verify the user when you view encrypted content, change configurations or unlock. Verification is performed by iOS; the app neither obtains nor stores your facial data.</td><td>Face ID unlock is unavailable, but you can still unlock with your standalone password.</td></tr>
 <tr><td>Photo Library Additions</td><td>Used only when you explicitly choose to write results back to the system photo library.</td><td>Results cannot be saved back to the system photo library; other features are unaffected.</td></tr>
+<tr><td>App Tracking Transparency (ATT)</td><td>After you enable optional analytics, iOS can request permission to measure advertising results and associate them with feature and purchase events on this device.</td><td>Without permission the app does not start UMeng analytics or performance monitoring, business event reporting or Apple Ads attribution. App protection and membership still work.</td></tr>
 </tbody>
 </table>
 <p>You can manage these permissions at any time in system settings. Unless required by law, refusing to provide the relevant information only makes the corresponding feature unavailable.</p>
@@ -279,7 +464,7 @@ footer a{color:inherit}
 <h2 id="en-3">3. Personal information we collect and use</h2>
 <p>We use the information we collect to: (1) ensure the basic operation of the product; (2) provide each feature and service; (3) optimize and improve the product and services; (4) safeguard users' security of use; and (5) comply with applicable laws and national standards.</p>
 <h3>3.1 Ensuring proper operation of the software and services</h3>
-<p>The app reads necessary system information locally on your device, such as hardware model, operating system version, app version, and network access method and type. This is used for local feature decisions and troubleshooting so as to pinpoint crash locations and abnormal behavior. Such information is not uploaded to our servers.</p>
+<p>At first use the app may check connectivity with the configuration service without sending an event payload, installation identifier or cookie. Loading product configuration and policy documents, retrieving products and syncing membership require connections to the relevant hosting service or the App Store. A network connection reveals its source IP to the receiving service. These services are independent of optional analytics.</p>
 <h3>3.2 Information you provide voluntarily</h3>
 <p>When you contact us by email with feedback or questions, we receive the email address, the content of your message and any contact details you choose to include. We use it to meet your requests, provide related products or services, or for the purpose of anti-fraud. Do not include passwords or full payment credentials in your message.</p>
 <h3>3.3 Changes in the purpose of collection and use</h3>
@@ -297,22 +482,27 @@ footer a{color:inherit}
 <li>necessary to maintain the stable and secure operation of the software and related services, such as detecting and handling software faults;</li>
 <li>other circumstances provided for by applicable laws and regulations.</li>
 </ul>
-<h3>3.5 Non-personal information</h3>
-<p>Where necessary, we collect data that cannot be directly linked to a specific individual, such as local run logs, crash logs and feature-usage statistics. Such information is kept only on your device, is used to diagnose performance issues and improve the product experience, is never associated with your identifying information, and is not used for advertising. If we combine non-personal information with personal information, it will be treated as personal information during that combination.</p>
+<h3>3.5 Optional analytics, diagnostics and advertising measurement</h3>
+<p>This app starts the optional services below only after you enable optional analytics and diagnostics, iOS authorizes tracking for this app, and the relevant service configuration is enabled. These are the activation conditions chosen for this app. You can change your choice in the app or in iOS Settings. If automatic diagnostics are already running, follow section 8.1 to stop them.</p>
+<ul>
+<li>UMeng analytics processes feature interactions and their outcomes, switch states and device and app information. Purchase-success events go to the business event service. To help diagnose problems, UMeng also monitors crashes, hangs, launch performance, memory and page performance. The SDK may process device and app information, identifiers such as IDFV and SDK-generated identifiers (and IDFA where actually available under system authorization and SDK configuration), network status, source IP address, session timing and performance diagnostics. When reporting attribution, the app may also send the installation identifier and attribution details to UMeng. Available identifiers depend on system permission and SDK settings. Collection of network bodies, web bridge content and application logs is disabled.</li>
+<li>Our business event service at logs.onlinedo.cn may receive an installation identifier, the IDFV supplied by iOS, event time and session information, feature names and counts, switch states, product identifiers and purchase entry points. With advertising measurement enabled, events can also include campaign details to measure which promotions lead to installs, feature use and purchases.</li>
+<li>Apple Ads / AdServices attribution measures installs, feature use and purchases associated with advertising. The app obtains a temporary token from Apple’s AdServices framework and sends it over HTTPS to Apple’s attribution endpoint, api-adservices.apple.com. The token is used only for that query; it is not stored on the device or included in UMeng events or business logs. Apple may return an attribution flag, advertising account, campaign, ad group, keyword and ad identifiers, conversion and claim types, country or region, placement, and click or impression times; available fields depend on Apple’s response. The attribution result is saved locally. When both analytics and attribution are authorized and enabled, the result may be associated with an installation identifier, IDFV, feature interactions or purchase events and sent to UMeng or the business event service. Withdrawing the relevant permission stops new attribution requests and removes the locally saved attribution result.</li>
+</ul>
 
 <h2 id="en-4">4. Cookies and similar technologies</h2>
-<p>Cookies and similar technologies are common technologies on the internet. "App Lock" is a local app running on iOS and does not run in a browser environment, so it uses no cookies or similar technologies. The app only uses iOS preferences (UserDefaults) to store a small number of feature flags locally, such as whether you have read this privacy policy. Such data contains no identifying information and never leaves your device.</p>
+<p>The app uses local preferences to store your privacy choices, configuration and attribution results. It uses an Apple-issued token temporarily when checking Apple Ads attribution. When accessing hosted pages or other online services, see the relevant provider’s privacy information.</p>
 
 <h2 id="en-5">5. Storage and protection of information</h2>
 <h3>5.1 Storage location</h3>
-<p>In accordance with applicable laws, personal information collected within the mainland of China is stored within the mainland of China. All business data of "App Lock" (including encrypted files, app-locking configurations, intrusion-capture images, password hashes and key material) is stored in the app sandbox and the system-protected encrypted storage area on your device. We operate no personal-information server of our own and store no personal information content on any server. We do not currently transfer information outside the mainland of China; if we ever do, we will follow the rules of the relevant jurisdictions or obtain your consent.</p>
+<p>Vault content, app selections, PIN verification data and keys are stored on this device. The optional data listed in section 3.5 is sent to the respective services when the permissions described there are granted. Processing locations for Apple, UMeng, GitHub, Alibaba Cloud and other online services depend on their service configurations and privacy policies. Currently chenzheng.club uses Alibaba Cloud ESA nodes outside the Chinese mainland, so page and configuration requests and ordinary connection information may be processed outside the Chinese mainland. This does not upload your vault content to the hosting platform.</p>
 <h3>5.2 Retention period</h3>
-<p>We retain your personal information only for as long as necessary to achieve the relevant purpose, for example the email address you provide when giving feedback. Because local data is stored on your device along with the app, uninstalling the app deletes the related data.</p>
+<p>We retain information for the period needed to provide the service, respond to feedback and meet legal obligations. Deleting a local copy or uninstalling the app does not automatically delete analytics already sent. You may request access or deletion using the contact in section 11.</p>
 <h3>5.3 Security measures</h3>
 <p>We attach great importance to the security of your personal information and take reasonable technical and organizational measures to prevent improper use, unauthorized access, public disclosure, use, modification, damage, loss or leakage:</p>
 <ul>
-<li>The security design follows a "data stays on the device" principle. Encrypted files and key material are kept in the iOS protected storage area and protected by iOS data protection mechanisms (file encryption attributes and Keychain). Viewing or restoring content requires Face ID / Touch ID or your standalone password.</li>
-<li>The app integrates no third-party SDK, advertising platform or analytics service, which reduces the risk of data reaching third parties at the source.</li>
+<li>Private content protected by the app stays on your device. Encrypted files and key material are kept in the iOS protected storage area and protected by iOS data protection mechanisms (file encryption attributes and Keychain). Viewing or restoring content requires Face ID / Touch ID or your standalone password.</li>
+<li>Optional analytics requires your permission. Business events use HTTPS, and encryption is enabled for UMeng reports. Events exclude vault content and your list of selected apps.</li>
 <li>We maintain an emergency response plan. In the event of a user information security incident, we start the plan immediately, notify you of the incident's basic situation and possible impact, the measures taken and to be taken, self-protection advice and remedies as required by law, and report the handling to regulators as required.</li>
 </ul>
 <p>Please understand that, given technical limitations and the variety of possible malicious means, even with every reasonable safeguard no system on the internet can guarantee absolute security of information. We strongly recommend you take active measures to protect your personal information, including not disclosing your password or other personal information to others. Please also note that the protective measures in this policy apply only to the "App Lock" software and related services. Once you leave "App Lock" and browse or use other websites, services or content, we have no ability or obligation to protect any personal information you submit on those other apps or websites.</p>
@@ -324,29 +514,47 @@ footer a{color:inherit}
 <li>With your explicit authorization, we share only the information necessary to achieve the relevant purpose. If a third party needs to use personal information beyond that authorization, it will obtain your consent again.</li>
 <li>We sign strict confidentiality agreements with each recipient, assess its data security capability and environment, and require it to process the information with confidentiality and security measures no less protective than those required by this privacy policy.</li>
 </ul>
-<p>All privacy data of "App Lock" is stored locally on your device, and there is no technical path for outbound sharing. Except as otherwise required by law, we do not provide your personal information to any third party.</p>
+<p>Private content used for app protection stays on your device. Sections 3.5 and 7 describe optional data sent to other services and the recipients.</p>
 <h3>6.2 Transfer</h3>
 <p>We do not transfer your personal information to any company, organization or individual. The only case involving information you provide voluntarily is feedback or inquiry content you send us by email, which travels through the email channel to our mailbox for the purpose of handling your request. If a merger, acquisition or bankruptcy liquidation involves a transfer of personal information, we will require the new holder to remain bound by this privacy policy, or obtain your authorization again.</p>
 <h3>6.3 Public disclosure</h3>
 <p>We disclose your personal information publicly only in the following cases: after your explicit consent; when required by law, legal procedure, litigation or mandatory demands of competent authorities; and where disclosure is unavoidable, in which case we will inform you in advance of the purpose and the types of information to be disclosed and obtain your explicit consent before disclosing it.</p>
 
-<h2 id="en-7">7. Service providers</h2>
-<p>The "App Lock" app itself integrates no third-party SDK. The following third parties are involved only when you use the related service or visit our official website, and their handling of data is governed by their own policies:</p>
+<h2 id="en-7">7. Third-party SDKs, advertising attribution and other services</h2>
+<p>The services below process information for the purposes and under the activation conditions described here. Section 3.5 governs authorization for UMeng analytics, performance diagnostics, business logs and Apple Ads attribution. Declining or withdrawing optional consent does not affect app protection, product lookup, purchases or membership restoration.</p>
+<h3>7.1 UMeng mobile analytics SDK (U-App) and application performance monitoring (U-APM)</h3>
+<table><tbody>
+<tr><th scope="row" style="width:7em">Provider</th><td>友盟同欣（北京）科技有限公司 (UMeng).</td></tr>
+<tr><th scope="row" style="width:7em">Purpose</th><td>Measure app activity, feature interactions and outcomes, and diagnose crashes, hangs, launch, memory and page performance to improve the app and its stability.</td></tr>
+<tr><th scope="row" style="width:7em">Information</th><td>Device and app information; IDFV and SDK-generated identifiers (and IDFA where actually available under system authorization and SDK configuration); network status, source IP address, launch and session timing, feature events, crash stacks and performance diagnostics. When attribution reporting is enabled, the SDK may also receive the installation identifier and advertising attribution results described in section 3.5.</td></tr>
+<tr><th scope="row" style="width:7em">Processing and activation</th><td>The SDK collects data during app use and diagnostic events and transmits encrypted reports to UMeng only after optional analytics consent and system tracking authorization are granted and the relevant configuration is enabled. Collection of network bodies, web bridge content and application logs is disabled. UMeng’s own Apple Search Ads and SKAdNetwork attribution features are disabled.</td></tr>
+<tr><th scope="row" style="width:7em">Controls and policy</th><td>Use the controls in section 8.1 to turn it off. Automatic crash and performance monitors already running stop fully after you quit and reopen the app. See <a href="https://www.umeng.com/page/policy">UMeng’s privacy policy</a>.</td></tr>
+</tbody></table>
+<h3>7.2 Apple Ads / AdServices advertising attribution</h3>
+<table><tbody>
+<tr><th scope="row" style="width:7em">Provider</th><td>Apple, through the iOS AdServices framework and Apple’s attribution endpoint.</td></tr>
+<tr><th scope="row" style="width:7em">Purpose</th><td>Identify installs and conversions associated with Apple Ads and measure related feature use and purchase outcomes.</td></tr>
+<tr><th scope="row" style="width:7em">Information and recipient</th><td>The temporary attribution token is sent only to Apple. Apple returns the advertising attribution fields listed in section 3.5. The app does not send photos, videos, contact or note content, or the list of selected apps to this endpoint.</td></tr>
+<tr><th scope="row" style="width:7em">Use of results</th><td>Results are saved locally. Only when both analytics and attribution are authorized and enabled may they be associated with an installation identifier, IDFV and feature or purchase events and sent to UMeng or logs.onlinedo.cn. The temporary token is never sent to those services.</td></tr>
+<tr><th scope="row" style="width:7em">Controls and policies</th><td>This app queries attribution only when optional consent, system tracking permission and attribution configuration all permit it. Withdrawing permission stops new queries and removes the local result. See <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a> and <a href="https://www.apple.com/legal/privacy/data/en/apple-advertising/">Apple Advertising &amp; Privacy</a>.</td></tr>
+</tbody></table>
+<h3>7.3 Business events, purchases and hosting</h3>
 <ul>
-<li>Apple / App Store: products, purchases, restoration and subscription management; see <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</li>
-<li>GitHub Pages: hosts our official website, policies, encrypted configuration and some assets; requests may generate provider access logs. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>.</li>
+<li>The business event service at logs.onlinedo.cn measures feature use and purchase outcomes. It receives the events, device and installation identifiers, and authorized advertising attribution fields described in section 3.5 over HTTPS. It does not receive vault files or contact or note content.</li>
+<li>Apple / App Store provides products, payments, subscriptions and restored purchases through StoreKit, subject to <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>.</li>
+<li>GitHub Pages and Alibaba Cloud ESA (chenzheng.club) host the website, policies, terms and product configuration. For access, file delivery and security, the hosting services may receive ordinary connection information such as source IP address, requested URL, time, and browser or system information. Opening these files does not enable optional analytics. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a> and <a href="https://terms.aliyun.com/legal-agreement/terms/suit_bu1_ali_cloud/suit_bu1_ali_cloud202107091605_49213_4_12_19291.html">Alibaba Cloud privacy policy</a>.</li>
 </ul>
-<p>Providers' independent processing and retention are governed by their policies. We do not sell your personal information or local business data to data brokers.</p>
+<p>Each provider’s policy governs its independent processing and retention. We do not sell your personal information. Analytics and attribution data exclude vault content and your selected app list. Contact us under section 11 to request access to or deletion of information already sent.</p>
 
 <h2 id="en-8">8. Your rights</h2>
 <h3>8.1 Withdrawing consent</h3>
-<p>You can change your authorization for "App Lock" in system settings at any time. Once you withdraw consent, we no longer process the corresponding personal information. Your withdrawal does not affect processing carried out under your earlier authorization.</p>
+<p>Turn off optional analytics and diagnostics under Settings → About &amp; Privacy in the app, or revoke the system permission under iOS Settings → Privacy &amp; Security → Tracking. Turning off either permission stops the app from sending new analytics events and business logs or initiating attribution. To stop UMeng’s automatic crash and performance monitors if they are already running, quit and reopen the app. App protection, product lookup and membership continue to work. You may also contact us about access to or deletion of data already sent.</p>
 <h3>8.2 Deletion</h3>
 <p>You can delete your files and other data within "App Lock". Uninstalling the "App Lock" app from your iOS device removes all local data along with it. If a file was deleted from the system photo library, you can also recover it from the system Photos app's "Recently Deleted".</p>
 <h3>8.3 Correction</h3>
 <p>You can modify app-locking configurations, change your standalone password, or delete encrypted files and related records inside the app.</p>
 <h3>8.4 Accessing this privacy policy</h3>
-<p>You can view the full text of this privacy policy in the app under "Settings" – "Privacy Policy".</p>
+<p>You can open this policy under Settings → About &amp; Privacy → Privacy Policy in the app or from the initial optional analytics prompt. Reading the policy does not enable analytics.</p>
 <h3>8.5 Notice on termination of service</h3>
 <p>If we cease operation, we will promptly stop collecting your personal information, notify you by individual delivery or public announcement, and delete or anonymize the personal information we hold.</p>
 
@@ -365,7 +573,7 @@ footer a{color:inherit}
 <p>1. To ensure that "App Lock" operates properly and securely, we request or use relevant operating-system permissions according to actual business scenarios.</p>
 <p>2. To protect your right to know, the table above lists the operating-system permissions the product may request or use. You may manage these permissions as needed.</p>
 <p>3. As the product upgrades, the types and purposes of permissions requested or used change with the product's features, and we will update the list in a timely manner so that you stay informed of permission requests and use.</p>
-<p>4. Please note that "App Lock" integrates no third-party SDK; all permissions are requested directly by this app, and there is no third-party plugin requesting additional permissions.</p>
+<p>4. iOS manages feature permissions such as Screen Time separately from tracking permission. Declining optional analytics or tracking does not affect on-device protection, purchases or membership restoration.</p>
 </section>
 
 </main>
@@ -379,8 +587,9 @@ footer a{color:inherit}
   var langA=document.querySelectorAll('#langSeg a');
   var cur=null;
   function langOf(hash){
-    var h=(hash||'').replace(/^#/,'');
+    var h=(hash||'').replace(/^#/,'').toLowerCase();
     if(h.indexOf('en')===0) return 'en';
+    if(h.indexOf('zh-tw')===0 || h.indexOf('zh-hant')===0 || h.indexOf('zh-hk')===0) return 'zh-TW';
     if(h.indexOf('zh')===0) return 'zh';
     return null;
   }
@@ -391,8 +600,8 @@ footer a{color:inherit}
     if(cur!==l){
       docs.forEach(function(d){ d.classList.toggle('on', d.getAttribute('data-doc')===l); });
       langA.forEach(function(a){ a.classList.toggle('on', a.dataset.lang===l); });
-      document.documentElement.lang = (l==='zh')?'zh-CN':'en';
-      document.title = (l==='zh'?'「应用锁」隐私政策':'App Lock Privacy Policy')+' · 应用锁 AppLock';
+      document.documentElement.lang = l==='zh-TW'?'zh-TW':(l==='zh'?'zh-CN':'en');
+      document.title = (l==='zh-TW'?'「應用鎖」隱私權政策':(l==='zh'?'「应用锁」隐私政策':'App Lock Privacy Policy'))+' · AppLock';
       cur=l;
       if(scrollTop) window.scrollTo(0,0);
     }
