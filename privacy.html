@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-policy-revision="20261211">
+<html lang="zh-CN" data-policy-revision="20261229" data-policy-sequence="1">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -65,7 +65,8 @@ footer{max-width:860px;margin:0 auto;padding:26px 20px 40px;color:var(--muted);f
   border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between}
 footer a{color:inherit}
 @media (max-width:640px){
-  .doc{padding:26px 20px 34px;border-radius:12px}
+  .doc{padding:26px 20px 34px;border-radius:12px;overflow-wrap:anywhere}
+  [id^="zh-"],[id^="en-"]{scroll-margin-top:120px}
   .doc h1{font-size:20px}.doc h2{font-size:16px}
   .toc ul{columns:1}
   .hd{padding:10px 14px;row-gap:8px}
@@ -102,7 +103,8 @@ footer a{color:inherit}
 <!-- ======================= 中文 ======================= -->
 <section class="doc" id="doc-zh" data-doc="zh" lang="zh-CN">
 <h1>「应用锁」隐私政策</h1>
-<p>更新日期：2026年12月11日。开发者：chenzhengsoft；联系邮箱：<a href="mailto:chenzhengsoft@outlook.com">chenzhengsoft@outlook.com</a>。</p>
+<p>更新日期：2026年12月29日。开发者：chenzhengsoft；联系邮箱：<a href="mailto:chenzhengsoft@outlook.com">chenzhengsoft@outlook.com</a>。</p>
+<p>本次更新说明了<a href="#zh-adpex">爱德如何统计广告带来的激活和付费</a>。您可以随时<a href="#zh-withdraw">关闭可选统计与诊断</a>。</p>
 
 <nav class="toc" aria-label="目录">
   <p class="toc-t">目录 / Contents</p>
@@ -138,7 +140,7 @@ footer a{color:inherit}
 <tr><td>相机</td><td>用于入侵拍摄功能，在检测到未经授权的拍摄尝试时记录影像并向您展示警示信息。所拍摄图片仅保存在本机。</td><td>无法使用入侵拍摄功能，不影响其他功能。</td></tr>
 <tr><td>面部识别（Face ID）</td><td>用于在您查看加密内容、修改配置或解锁时验证使用者身份。验证由 iOS 系统完成，应用不获取也不存储您的面部数据。</td><td>无法使用 Face ID 解锁功能，但仍可使用独立密码解锁。</td></tr>
 <tr><td>添加到照片库（Photo Library Additions）</td><td>仅在您主动选择将处理结果写回系统相册时使用。</td><td>无法将结果保存回系统相册，不影响其他功能。</td></tr>
-<tr><td>App 跟踪透明度（ATT）</td><td>开启可选统计后，在有相应配置时由 iOS 请求许可，以衡量推广效果并关联设备上的功能和购买事件。</td><td>未允许时不启用友盟统计、性能监控、行为日志上报或 Apple Ads 归因。应用保护和会员服务仍可使用。</td></tr>
+
 </tbody>
 </table>
 <p>您可在系统设置中随时管理上述权限。除法律法规另有规定外，拒绝提供相关信息仅会使相应功能无法使用。</p>
@@ -165,21 +167,23 @@ footer a{color:inherit}
 <li>法律法规规定的其他情形。</li>
 </ul>
 <h3>3.5 可选统计、诊断与推广衡量</h3>
-<p>本应用仅在您开启「可选统计与诊断」、iOS 已允许此 App 跟踪且相应服务配置已开启时，才启动下列可选服务。这是本应用采用的启用条件。您可在应用内或系统设置撤回选择；对已启动的自动诊断，请按第 8.1 节退出并重新打开应用。</p>
+<p>「可选统计与诊断」默认关闭。您在应用内开启后，以下服务才会按各自配置运行。应用不请求系统跟踪授权。撤回选择的方式见第 8.1 节。</p>
 <ul>
-<li>友盟+ 移动统计处理功能操作、操作结果、开关状态及设备与应用信息。购买成功事件发送至业务日志服务。友盟还会自动监测崩溃、卡顿、启动、内存和页面性能，帮助我们排查故障。SDK 可处理设备与应用信息、设备标识（如 IDFV、SDK 生成的标识，以及系统授权和 SDK 配置允许且实际可用时的 IDFA）、网络状态、来源 IP、会话时间及性能诊断信息。开启归因结果上报时，App 还可能向友盟发送安装标识和归因信息。系统授权及 SDK 配置决定可获取的标识。我们未开启网络正文、网页桥接内容或应用日志采集。</li>
+<li>友盟+ 移动统计处理功能操作、操作结果、开关状态及设备与应用信息。购买成功事件发送至业务日志服务。友盟还会自动监测崩溃、卡顿、启动、内存和页面性能，帮助我们排查故障。SDK 可处理设备与应用信息、设备标识（如 IDFV、SDK 生成的标识）、网络状态、来源 IP、会话时间及性能诊断信息。开启归因结果上报时，App 还可能向友盟发送安装标识和归因信息。系统授权及 SDK 配置决定可获取的标识。我们未开启网络正文、网页桥接内容或应用日志采集。</li>
 <li>应用的业务日志发送到 logs.onlinedo.cn，可携带安装标识、系统提供的开发者标识 IDFV、事件时间与会话信息、操作类型和次数、开关状态、商品标识及购买入口。如同时开启推广衡量，还可能包含对应的广告系列信息，以统计哪些推广带来安装、功能使用和购买。</li>
-<li>Apple Ads／AdServices 广告归因用于衡量广告带来的安装、功能使用与购买。应用通过 Apple 的 AdServices 框架取得临时归因令牌，并经 HTTPS 将令牌发送至 Apple 归因接口 api-adservices.apple.com。令牌仅用于该次查询，不作为业务日志或友盟事件上报，也不保存在本机。Apple 可能返回是否归因、广告账户、广告系列、广告组、关键词及广告标识、转化类型、归因类型、国家或地区、广告版位和点击或展示时间；具体字段以 Apple 返回结果为准。归因结果保存在本机；在统计及归因均获得授权并启用时，结果可与安装标识、IDFV、功能操作或购买事件关联后发送至友盟或业务日志服务。撤回相关授权后，应用停止发起新的归因请求并清除本机保存的归因结果。</li>
+<li>应用通过 AdServices 获取临时令牌，仅向 Apple（api-adservices.apple.com）发送，用于查询 Apple Ads 归因。为在网络中断后继续查询，应用可在本机暂存令牌，在查询完成、撤回同意或检测到令牌超过 24 小时有效期时清除。应用仅保存标准归因字段，包括归因结果、广告账户、广告系列、广告组、关键词和广告标识、转化类型、归因类型、国家或地区及广告版位，不保存点击或展示时间。统计和归因均启用时，归因结果可与安装标识、IDFV、功能操作或购买事件关联后发送至友盟或业务日志服务。</li>
+<li>我们使用爱德（AdPex）统计哪些 Apple Ads 广告带来了应用激活和付费。只有您开启「可选统计与诊断」、我们启用相应服务，且 Apple 确认本次安装来自匹配的广告账户并提供必要的归因信息时，应用才向爱德发送事件。未归因的安装和购买不会发送给爱德。详见<a href="#zh-adpex">第 7.3 节</a>。</li>
 </ul>
 
 <h2 id="zh-4">4. Cookie 与同类技术</h2>
-<p>应用使用本机偏好设置保存隐私选择、配置和推广衡量结果。只有查询 Apple Ads 推广效果时，才临时使用 Apple 提供的令牌。访问托管页面或其他在线服务时，应同时参阅该服务的隐私说明。</p>
+<p>应用使用本机存储保存隐私选择、配置和推广衡量结果。只有查询 Apple Ads 推广效果时，才临时使用 Apple 提供的令牌。访问托管页面或其他在线服务时，应同时参阅该服务的隐私说明。</p>
 
 <h2 id="zh-5">5. 信息的存储与保护</h2>
 <h3>5.1 存储地点</h3>
-<p>您的保险箱内容、应用选择、PIN 验证资料和密钥保存在本设备。第 3.5 节列出的可选数据会在满足授权条件后发送至对应服务，而非全部保留在设备上。Apple、友盟、GitHub 和阿里云等在线服务的处理地点依实际服务配置及其隐私政策而定。目前 chenzheng.club 使用中国内地以外的阿里云 ESA 节点；访问页面或下载配置时，请求和通常的网络连接信息可能由境外节点处理。保险箱内容不会因此上传至托管平台。</p>
+<p>您的保险箱内容、应用选择、PIN 验证资料和密钥保存在本设备。第 3.5 节列出的可选数据会在满足授权条件后发送至对应服务，而非全部保留在设备上。Apple、友盟、爱德、GitHub 和阿里云等在线服务的处理地点依实际服务配置及其隐私政策而定。目前 chenzheng.club 使用中国内地以外的阿里云 ESA 节点；访问页面或下载配置时，请求和通常的网络连接信息可能由境外节点处理。保险箱内容不会因此上传至托管平台。</p>
 <h3>5.2 存储期限</h3>
 <p>我们仅在提供服务、处理反馈和履行法定义务所需期间内保留相关信息。删除本机副本或卸载应用不会自动删除已发送的统计数据。您可通过第 11 节的邮箱申请查阅或删除已发送的信息。</p>
+<p>为识别首次付费、套餐变更和重复交易，启用付费归因时，应用会在本机保存已验证的交易记录和发送状态。首次启用时，已有交易只用于本机比对，不补报为新购买。激活事件自 Apple 生成归因令牌起、付费事件自应用首次将其列入待发队列起，均在 24 小时内尝试发送。超过时限后停止发送。该时限不代表爱德的数据保存期限。</p>
 <h3>5.3 安全措施</h3>
 <p>我们非常重视您个人信息的安全，将努力采取合理的安全措施（包括技术方面和管理方面）保护您的个人信息，防止其被不当使用或未经授权访问、公开披露、使用、修改、损坏、丢失或泄漏。具体包括：</p>
 <ul>
@@ -203,24 +207,34 @@ footer a{color:inherit}
 <p>我们仅会在以下情况下公开披露您的个人信息：获得您明确同意后；基于法律、法律程序、诉讼或政府主管部门强制性要求；以及在必须公开披露时，我们会事先告知您公开披露的目的与信息类型，并在征得您的明确同意后进行披露。</p>
 
 <h2 id="zh-7">7. 第三方 SDK、广告归因与其他服务</h2>
-<p>下列服务按照所述目的及启用条件处理信息。友盟统计、性能诊断、业务日志和 Apple Ads 归因均受第 3.5 节的授权条件约束；拒绝或撤回可选授权不影响应用保护、商品查询、购买或恢复会员。</p>
+<p>下列服务按照所述目的及启用条件处理信息。友盟统计、性能诊断、业务日志、Apple Ads 归因和爱德回传均受第 3.5 节的授权条件约束；拒绝或撤回可选授权不影响应用保护、商品查询、购买或恢复会员。</p>
 <h3>7.1 友盟移动统计 SDK（U-App）及应用性能监控（U-APM）</h3>
 <table><tbody>
 <tr><th scope="row" style="width:7em">提供方</th><td>友盟同欣（北京）科技有限公司。</td></tr>
 <tr><th scope="row" style="width:7em">使用目的</th><td>统计应用活跃度、功能操作及操作结果，分析使用情况、崩溃、卡顿、启动、内存和页面性能，以改善产品体验与运行稳定性。</td></tr>
-<tr><th scope="row" style="width:7em">信息范围</th><td>设备及应用信息、设备标识（IDFV、SDK 生成的标识，以及系统授权和 SDK 配置允许且实际可用时的 IDFA）、网络状态、来源 IP、启动和会话时间、功能事件、崩溃堆栈及性能诊断信息。启用归因结果上报时，还可能接收第 3.5 节所述安装标识及广告归因结果。</td></tr>
-<tr><th scope="row" style="width:7em">处理与启用</th><td>在本应用的可选统计和系统跟踪授权均允许、相应配置启用后，由 SDK 在应用运行和发生诊断事件时采集并加密传输至友盟。未开启网络正文、网页桥接内容或应用日志采集；未启用友盟 SDK 自身的 Apple Search Ads／SKAdNetwork 归因。</td></tr>
+<tr><th scope="row" style="width:7em">信息范围</th><td>设备及应用信息、设备标识（IDFV、SDK 生成的标识）、网络状态、来源 IP、启动和会话时间、功能事件、崩溃堆栈及性能诊断信息。启用归因结果上报时，还可能接收第 3.5 节所述安装标识及广告归因结果。</td></tr>
+<tr><th scope="row" style="width:7em">处理与启用</th><td>在本应用的可选统计已获同意、相应配置启用后，由 SDK 在应用运行和发生诊断事件时采集并加密传输至友盟。未开启网络正文、网页桥接内容或应用日志采集；未启用友盟 SDK 自身的 Apple Search Ads／SKAdNetwork 归因。</td></tr>
 <tr><th scope="row" style="width:7em">关闭与政策</th><td>可按第 8.1 节关闭。已启动的自动崩溃与性能监控需退出并重新打开应用才会完全停止。<a href="https://www.umeng.com/page/policy">友盟+ 隐私政策</a>。</td></tr>
 </tbody></table>
 <h3>7.2 Apple Ads／AdServices 广告归因</h3>
 <table><tbody>
-<tr><th scope="row" style="width:7em">提供方</th><td>Apple。此服务通过 iOS 的 AdServices 框架及 Apple 归因接口提供。</td></tr>
+<tr><th scope="row" style="width:7em">提供方</th><td>Apple 通过 iOS 的 AdServices 框架和归因接口提供归因结果。</td></tr>
 <tr><th scope="row" style="width:7em">使用目的</th><td>识别 Apple Ads 推广带来的安装及转化，衡量相应功能使用和购买效果。</td></tr>
 <tr><th scope="row" style="width:7em">信息与接收方</th><td>临时归因令牌仅发送至 Apple；Apple 返回第 3.5 节列明的广告归因字段。应用不向该归因接口发送照片、视频、联系人、笔记内容或所选应用清单。</td></tr>
 <tr><th scope="row" style="width:7em">结果使用</th><td>结果保存在本机；仅在统计及归因同时获准并启用时，可能与安装标识、IDFV 和功能或购买事件关联后发送至友盟或 logs.onlinedo.cn。临时令牌不会发送至这些服务。</td></tr>
-<tr><th scope="row" style="width:7em">关闭与政策</th><td>本应用在可选授权、系统跟踪许可和归因配置均允许时才发起查询。撤回授权会停止新查询并清除本机归因结果。参阅 <a href="https://www.apple.com/legal/privacy/">Apple 隐私政策</a>、<a href="https://www.apple.com/legal/privacy/data/zh-cn/apple-advertising/">Apple 广告与隐私</a>。</td></tr>
+<tr><th scope="row" style="width:7em">关闭与政策</th><td>本应用在应用内可选统计和归因配置均允许时才发起查询。撤回授权会停止新查询并清除本机归因结果。参阅 <a href="https://www.apple.com/legal/privacy/">Apple 隐私政策</a>、<a href="https://www.apple.com/legal/privacy/data/zh-cn/apple-advertising/">Apple 广告与隐私</a>。</td></tr>
 </tbody></table>
-<h3>7.3 业务日志、购买与页面托管</h3>
+<h3 id="zh-adpex">7.3 爱德（AdPex）广告归因与转化统计</h3>
+<table><tbody>
+<tr><th scope="row" style="width:7em">接收方与用途</th><td>应用通过 HTTPS 向<a href="https://adpex.ad-concepts.cn/pages/home">爱德（AdPex）</a>的服务器（adpex.ad-concepts.cn）发送符合第 3.5 节条件的事件，用于按广告系列统计本应用的激活次数、付费次数和金额。</td></tr>
+<tr><th scope="row">激活（ACTIVATE）</th><td>应用以首次向 Apple 查询归因的时间作为激活时间。日常打开应用不会重复计为激活。激活事件不含购买金额。</td></tr>
+<tr><th scope="row">付费（PAY）</th><td>仅在我们另行启用付费回传后，应用才会结合有效的 Apple 归因结果和经 App Store 验证的交易发送付费事件。例如首次购买、免费试用后首次付费、到期后主动重订或付费变更套餐。应用可使用本机已有的归因结果，无需再次查询 Apple。</td></tr>
+<tr><th scope="row">不计入付费的情况</th><td>免费交易、同一套餐的常规续订、恢复购买、家庭共享和发送前已撤销的交易不计为新增付费。应用不向爱德发送退款事件。</td></tr>
+<tr><th scope="row">两类事件均包含</th><td>本应用的 App Store 编号，广告账户、广告系列、广告组、关键词和广告的编号，归因结果、归因类型、转化类型（下载、重新下载或预订）、国家或地区，以及事件类型、时间、时区标记和币种。爱德可看到网络请求的来源 IP 地址。</td></tr>
+<tr><th scope="row">付费金额与时间</th><td>付费事件另含该笔交易的实际金额，使用交易原币种。事件时间为应用首次将该笔交易列入待发队列的时间，可能与扣款时间不同。</td></tr>
+<tr><th scope="row">不会发送给爱德</th><td>应用不会在事件中附带设备广告标识（IDFA）、开发者标识（IDFV）、安装标识、Apple 归因令牌、交易编号、商品编号、收据、所选应用清单或保险箱内容。关闭方式见<a href="#zh-withdraw">第 8.1 节</a>。</td></tr>
+</tbody></table>
+<h3>7.4 业务日志、购买与页面托管</h3>
 <ul>
 <li>业务日志服务（logs.onlinedo.cn）用于统计功能操作和购买结果，接收第 3.5 节列明的事件、设备与安装标识及获准使用的广告归因字段，通过 HTTPS 传输；不接收保险箱文件、联系人或笔记正文。</li>
 <li>Apple／App Store 通过 StoreKit 提供商品、支付、订阅和恢复购买服务，适用 <a href="https://www.apple.com/legal/privacy/">Apple 隐私政策</a>。</li>
@@ -229,14 +243,15 @@ footer a{color:inherit}
 <p>第三方独立处理信息的规则及保留安排以其政策为准。我们不会出售您的个人信息；统计和归因数据不包含保险箱内容或所选应用清单。您可按第 11 节联系我们申请查阅或删除已发送的信息。</p>
 
 <h2 id="zh-8">8. 您的权利</h2>
-<h3>8.1 撤回授权同意</h3>
-<p>您可在「设置 → 关于与隐私说明」关闭「可选统计与诊断」，或从 iOS「设置 → 隐私与安全性 → 跟踪」撤回系统许可。关闭任一项后，应用停止发起新的统计事件、业务日志和归因请求。已启动的友盟自动崩溃与性能监控须完全退出并重新打开应用才会停止。应用保护、商品查询和会员权益继续工作。您也可联系我们处理已发送数据的查阅或删除请求。</p>
+<h3 id="zh-withdraw">8.1 撤回授权同意</h3>
+<p>您可随时在应用内「设置 → 关于与隐私说明」关闭「可选统计与诊断」。关闭后，应用停止发送新的统计事件和业务日志，也不再向 Apple 查询归因或向爱德发送激活、付费事件。应用会清除本机的临时归因令牌、归因结果、归因用的交易记录和待发任务。应用会保留防止重复统计安装的标记。</p>
+<p>关闭开关不会自动删除爱德等服务已收到的数据。您可按<a href="#zh-11">第 11 节</a>联系我们申请查阅或删除。若友盟自动崩溃与性能监控已启动，请完全退出并重新打开应用以停止监控。关闭可选统计不影响应用保护、商品查询、购买、恢复购买或会员权益。</p>
 <h3>8.2 删除</h3>
 <p>您可以在「应用锁」中删除您的文件信息和其他数据。卸载 iOS 设备上的「应用锁」App 即会连同全部本地数据一并移除；若您的文件已从系统相册删除，也可通过系统「照片」App 的「最近删除」进行恢复。</p>
 <h3>8.3 更正</h3>
 <p>您可以在应用内修改应用锁定配置、修改独立密码，或删除已加密的文件与相关记录。</p>
 <h3>8.4 访问隐私政策</h3>
-<p>您可从应用内「设置 → 关于与隐私说明 → 查看隐私政策」或首次可选统计提示打开本政策。查看政策不会开启统计。</p>
+<p>您可从应用内「设置 → 关于与隐私说明 → 查看隐私政策」打开本政策。查看政策不会开启统计。</p>
 <h3>8.5 停止运营时的告知</h3>
 <p>如我们停止运营，将及时停止收集您个人信息的活动，以逐一送达或公告的形式通知您，并对所持有的您的个人信息进行删除或匿名化处理。</p>
 
@@ -255,13 +270,14 @@ footer a{color:inherit}
 <p>1. 为保障「应用锁」能实现与安全稳定运行，我们将根据实际业务场景申请或使用操作系统的相关权限。</p>
 <p>2. 为保障您的知情权，我们通过上表展示产品可能申请、使用的相关操作系统权限，您可以根据实际需要对相关权限进行管理。</p>
 <p>3. 根据产品升级，申请、使用权限的类型与目的会随产品功能变动，我们将及时调整列表以确保您及时获悉权限的申请与使用情况。</p>
-<p>4. 屏幕使用时间等功能权限和跟踪许可均由 iOS 独立管理。拒绝可选统计或跟踪不影响本机保护和购买、恢复会员。</p>
+<p>4. 屏幕使用时间等功能权限均由 iOS 独立管理。拒绝可选统计不影响本机保护和购买、恢复会员。</p>
 </section>
 
 <!-- ======================= 繁體中文 ======================= -->
 <section class="doc" id="doc-zh-TW" data-doc="zh-TW" lang="zh-TW">
 <h1>「應用鎖」隱私權政策</h1>
-<p>更新日期：2026年12月11日。開發者：chenzhengsoft；聯絡郵箱：<a href="mailto:chenzhengsoft@outlook.com">chenzhengsoft@outlook.com</a>。</p>
+<p>更新日期：2026年12月29日。開發者：chenzhengsoft；聯絡郵箱：<a href="mailto:chenzhengsoft@outlook.com">chenzhengsoft@outlook.com</a>。</p>
+<p>本次更新說明了<a href="#zh-TW-adpex">愛德如何統計廣告帶來的啟用和付費</a>。您可以隨時<a href="#zh-TW-withdraw">關閉選用統計與診斷</a>。</p>
 
 <nav class="toc" aria-label="目錄">
   <p class="toc-t">目錄 / Contents</p>
@@ -297,7 +313,7 @@ footer a{color:inherit}
 <tr><td>相機</td><td>用於入侵拍攝功能，在檢測到未經授權的拍攝嘗試時記錄影像並向您展示警示資訊。所拍攝圖片僅儲存在本機。</td><td>無法使用入侵拍攝功能，不影響其他功能。</td></tr>
 <tr><td>面部識別（Face ID）</td><td>用於在您檢視加密內容、修改配置或解鎖時驗證使用者身份。驗證由 iOS 系統完成，應用不獲取也不儲存您的面部資料。</td><td>無法使用 Face ID 解鎖功能，但仍可使用獨立密碼解鎖。</td></tr>
 <tr><td>新增到照片庫（Photo Library Additions）</td><td>僅在您主動選擇將處理結果寫回系統相簿時使用。</td><td>無法將結果儲存回系統相簿，不影響其他功能。</td></tr>
-<tr><td>App 追蹤透明度（ATT）</td><td>開啟可選統計後，在有相應配置時由 iOS 請求許可，以衡量推廣效果並關聯裝置上的功能和購買事件。</td><td>未允許時不啟用友盟統計、效能監控、行為日誌上報或 Apple Ads 歸因。應用保護和會員服務仍可使用。</td></tr>
+
 </tbody>
 </table>
 <p>您可在系統設定中隨時管理上述權限。除法律法規另有規定外，拒絕提供相關資訊僅會使相應功能無法使用。</p>
@@ -324,21 +340,23 @@ footer a{color:inherit}
 <li>法律法規規定的其他情形。</li>
 </ul>
 <h3>3.5 可選統計、診斷與推廣衡量</h3>
-<p>本應用僅在您開啟「選用統計與診斷」、iOS 已允許此 App 追蹤且相應服務配置已開啟時，才啟動下列可選服務。這是本應用採用的啟用條件。您可在應用內或系統設定撤回選擇；對已啟動的自動診斷，請按第 8.1 節退出並重新開啟應用。</p>
+<p>「選用統計與診斷」預設為關閉。您在應用程式內開啟後，下列服務才會依各自的設定運作。應用程式不會要求系統追蹤授權。撤回選擇的方式請見第 8.1 節。</p>
 <ul>
-<li>友盟+ 移動統計處理功能操作、操作結果、開關狀態及裝置與應用資訊。購買成功事件傳送至業務日誌服務。友盟還會自動監測崩潰、卡頓、啟動、記憶體和頁面效能，幫助我們排查故障。SDK 可處理裝置與應用資訊、裝置標識（如 IDFV、SDK 生成的標識，以及系統授權和 SDK 配置允許且實際可用時的 IDFA）、網路狀態、來源 IP、會話時間及效能診斷資訊。開啟歸因結果上報時，App 還可能向友盟傳送安裝標識和歸因資訊。系統授權及 SDK 配置決定可獲取的標識。我們未開啟網路正文、網頁橋接內容或應用日誌採集。</li>
+<li>友盟+ 移動統計處理功能操作、操作結果、開關狀態及裝置與應用資訊。購買成功事件傳送至業務日誌服務。友盟還會自動監測崩潰、卡頓、啟動、記憶體和頁面效能，幫助我們排查故障。SDK 可處理裝置與應用資訊、裝置標識（如 IDFV、SDK 生成的標識）、網路狀態、來源 IP、會話時間及效能診斷資訊。開啟歸因結果上報時，App 還可能向友盟傳送安裝標識和歸因資訊。系統授權及 SDK 配置決定可獲取的標識。我們未開啟網路正文、網頁橋接內容或應用日誌採集。</li>
 <li>應用的業務日誌傳送到 logs.onlinedo.cn，可攜帶安裝標識、系統提供的開發者標識 IDFV、事件時間與會話資訊、操作型別和次數、開關狀態、商品標識及購買入口。如同時開啟推廣衡量，還可能包含對應的廣告系列資訊，以統計哪些推廣帶來安裝、功能使用和購買。</li>
-<li>Apple Ads／AdServices 廣告歸因用於衡量廣告帶來的安裝、功能使用與購買。應用透過 Apple 的 AdServices 框架取得臨時歸因令牌，並經 HTTPS 將令牌傳送至 Apple 歸因介面 api-adservices.apple.com。令牌僅用於該次查詢，不作為業務日誌或友盟事件上報，也不儲存在本機。Apple 可能返回是否歸因、廣告帳戶、廣告系列、廣告組、關鍵詞及廣告標識、轉化型別、歸因型別、國家或地區、廣告版位和點選或展示時間；具體欄位以 Apple 返回結果為準。歸因結果儲存在本機；在統計及歸因均獲得授權並啟用時，結果可與安裝標識、IDFV、功能操作或購買事件關聯後傳送至友盟或業務日誌服務。撤回相關授權後，應用停止發起新的歸因請求並清除本機儲存的歸因結果。</li>
+<li>應用程式透過 AdServices 取得臨時權杖，僅傳送至 Apple（api-adservices.apple.com），用於查詢 Apple Ads 歸因。為在網路中斷後繼續查詢，應用程式可在本機暫存權杖，在查詢完成、撤回同意或偵測到權杖超過 24 小時有效期時清除。應用程式僅儲存標準歸因欄位，包括歸因結果、廣告帳戶、廣告活動、廣告群組、關鍵字和廣告識別碼、轉換類型、歸因類型、國家或地區及廣告版位，不儲存點擊或曝光時間。統計和歸因均啟用時，歸因結果可與安裝識別碼、IDFV、功能操作或購買事件關聯後傳送至友盟或業務日誌服務。</li>
+<li>我們使用愛德（AdPex）統計哪些 Apple Ads 廣告帶來了應用程式啟用和付費。只有在您開啟「選用統計與診斷」、我們啟用相應服務，且 Apple 確認這次安裝來自相符的廣告帳戶並提供必要的歸因資訊時，應用程式才會向愛德傳送事件。未歸因的安裝和購買不會傳送給愛德。詳見<a href="#zh-TW-adpex">第 7.3 節</a>。</li>
 </ul>
 
 <h2 id="zh-TW-4">4. Cookie 與同類技術</h2>
-<p>應用使用本機偏好設定儲存隱私選擇、配置和推廣衡量結果。只有查詢 Apple Ads 推廣效果時，才臨時使用 Apple 提供的令牌。訪問託管頁面或其他線上服務時，應同時參閱該服務的隱私說明。</p>
+<p>應用使用本機儲存空間儲存隱私選擇、配置和推廣衡量結果。只有查詢 Apple Ads 推廣效果時，才臨時使用 Apple 提供的令牌。訪問託管頁面或其他線上服務時，應同時參閱該服務的隱私說明。</p>
 
 <h2 id="zh-TW-5">5. 資訊的儲存與保護</h2>
 <h3>5.1 儲存地點</h3>
-<p>您的保險箱內容、應用選擇、PIN 驗證資料和金鑰儲存在本裝置。第 3.5 節列出的可選資料會在滿足授權條件後傳送至對應服務，而非全部保留在裝置上。Apple、友盟、GitHub 和阿里雲等線上服務的處理地點依實際服務配置及其隱私權政策而定。目前 chenzheng.club 使用中國內地以外的阿里雲 ESA 節點；訪問頁面或下載配置時，請求和通常的網路連線資訊可能由境外節點處理。保險箱內容不會因此上傳至託管平臺。</p>
+<p>您的保險箱內容、應用選擇、PIN 驗證資料和金鑰儲存在本裝置。第 3.5 節列出的可選資料會在滿足授權條件後傳送至對應服務，而非全部保留在裝置上。Apple、友盟、愛德、GitHub 和阿里雲等線上服務的處理地點依實際服務配置及其隱私權政策而定。目前 chenzheng.club 使用中國內地以外的阿里雲 ESA 節點；訪問頁面或下載配置時，請求和通常的網路連線資訊可能由境外節點處理。保險箱內容不會因此上傳至託管平臺。</p>
 <h3>5.2 儲存期限</h3>
 <p>我們僅在提供服務、處理反饋和履行法定義務所需期間內保留相關資訊。刪除本機副本或解除安裝應用不會自動刪除已傳送的統計資料。您可透過第 11 節的郵箱申請查閱或刪除已傳送的資訊。</p>
+<p>為了辨識首次付費、方案變更和重複交易，啟用付費歸因時，應用程式會在本機儲存已驗證的交易紀錄和傳送狀態。首次啟用時，既有交易只用於本機比對，不會補報為新購買。啟用事件自 Apple 產生歸因權杖起、付費事件自應用程式首次將其列入待傳送佇列起，均在 24 小時內嘗試傳送。超過時限後即停止傳送。此時限不代表愛德的資料保存期限。</p>
 <h3>5.3 安全措施</h3>
 <p>我們非常重視您個人資訊的安全，將努力採取合理的安全措施（包括技術方面和管理方面）保護您的個人資訊，防止其被不當使用或未經授權訪問、公開披露、使用、修改、損壞、丟失或洩漏。具體包括：</p>
 <ul>
@@ -362,24 +380,34 @@ footer a{color:inherit}
 <p>我們僅會在以下情況下公開披露您的個人資訊：獲得您明確同意後；基於法律、法律程式、訴訟或政府主管部門強制性要求；以及在必須公開披露時，我們會事先告知您公開披露的目的與資訊型別，並在徵得您的明確同意後進行披露。</p>
 
 <h2 id="zh-TW-7">7. 第三方 SDK、廣告歸因與其他服務</h2>
-<p>下列服務按照所述目的及啟用條件處理資訊。友盟統計、效能診斷、業務日誌和 Apple Ads 歸因均受第 3.5 節的授權條件約束；拒絕或撤回可選授權不影響應用保護、商品查詢、購買或恢復會員。</p>
+<p>下列服務按照所述目的及啟用條件處理資訊。友盟統計、效能診斷、業務日誌、Apple Ads 歸因和愛德回傳均受第 3.5 節的授權條件約束；拒絕或撤回可選授權不影響應用保護、商品查詢、購買或恢復會員。</p>
 <h3>7.1 友盟移動統計 SDK（U-App）及應用效能監控（U-APM）</h3>
 <table><tbody>
 <tr><th scope="row" style="width:7em">提供方</th><td>友盟同欣（北京）科技有限公司。</td></tr>
 <tr><th scope="row" style="width:7em">使用目的</th><td>統計應用活躍度、功能操作及操作結果，分析使用情況、崩潰、卡頓、啟動、記憶體和頁面效能，以改善產品體驗與執行穩定性。</td></tr>
-<tr><th scope="row" style="width:7em">資訊範圍</th><td>裝置及應用資訊、裝置標識（IDFV、SDK 生成的標識，以及系統授權和 SDK 配置允許且實際可用時的 IDFA）、網路狀態、來源 IP、啟動和會話時間、功能事件、崩潰堆疊及效能診斷資訊。啟用歸因結果上報時，還可能接收第 3.5 節所述安裝標識及廣告歸因結果。</td></tr>
-<tr><th scope="row" style="width:7em">處理與啟用</th><td>在本應用的可選統計和系統追蹤授權均允許、相應配置啟用後，由 SDK 在應用執行和發生診斷事件時採集並加密傳輸至友盟。未開啟網路正文、網頁橋接內容或應用日誌採集；未啟用友盟 SDK 自身的 Apple Search Ads／SKAdNetwork 歸因。</td></tr>
+<tr><th scope="row" style="width:7em">資訊範圍</th><td>裝置及應用資訊、裝置標識（IDFV、SDK 生成的標識）、網路狀態、來源 IP、啟動和會話時間、功能事件、崩潰堆疊及效能診斷資訊。啟用歸因結果上報時，還可能接收第 3.5 節所述安裝標識及廣告歸因結果。</td></tr>
+<tr><th scope="row" style="width:7em">處理與啟用</th><td>在本應用的選用統計已獲同意、相應配置啟用後，由 SDK 在應用執行和發生診斷事件時採集並加密傳輸至友盟。未開啟網路正文、網頁橋接內容或應用日誌採集；未啟用友盟 SDK 自身的 Apple Search Ads／SKAdNetwork 歸因。</td></tr>
 <tr><th scope="row" style="width:7em">關閉與政策</th><td>可按第 8.1 節關閉。已啟動的自動崩潰與效能監控需退出並重新開啟應用才會完全停止。<a href="https://www.umeng.com/page/policy">友盟+ 隱私權政策</a>。</td></tr>
 </tbody></table>
 <h3>7.2 Apple Ads／AdServices 廣告歸因</h3>
 <table><tbody>
-<tr><th scope="row" style="width:7em">提供方</th><td>Apple。此服務透過 iOS 的 AdServices 框架及 Apple 歸因介面提供。</td></tr>
+<tr><th scope="row" style="width:7em">提供方</th><td>Apple 透過 iOS 的 AdServices 框架和歸因介面提供歸因結果。</td></tr>
 <tr><th scope="row" style="width:7em">使用目的</th><td>識別 Apple Ads 推廣帶來的安裝及轉化，衡量相應功能使用和購買效果。</td></tr>
 <tr><th scope="row" style="width:7em">資訊與接收方</th><td>臨時歸因令牌僅傳送至 Apple；Apple 返回第 3.5 節列明的廣告歸因欄位。應用不向該歸因介面傳送照片、影片、聯絡人、筆記內容或所選應用清單。</td></tr>
 <tr><th scope="row" style="width:7em">結果使用</th><td>結果儲存在本機；僅在統計及歸因同時獲准並啟用時，可能與安裝標識、IDFV 和功能或購買事件關聯後傳送至友盟或 logs.onlinedo.cn。臨時令牌不會傳送至這些服務。</td></tr>
-<tr><th scope="row" style="width:7em">關閉與政策</th><td>本應用在可選授權、系統追蹤許可和歸因配置均允許時才發起查詢。撤回授權會停止新查詢並清除本機歸因結果。參閱 <a href="https://www.apple.com/legal/privacy/">Apple 隱私權政策</a>、<a href="https://www.apple.com/legal/privacy/data/zh-cn/apple-advertising/">Apple 廣告與隱私</a>。</td></tr>
+<tr><th scope="row" style="width:7em">關閉與政策</th><td>本應用在應用程式內選用統計和歸因配置均允許時才發起查詢。撤回授權會停止新查詢並清除本機歸因結果。參閱 <a href="https://www.apple.com/legal/privacy/">Apple 隱私權政策</a>、<a href="https://www.apple.com/legal/privacy/data/zh-cn/apple-advertising/">Apple 廣告與隱私</a>。</td></tr>
 </tbody></table>
-<h3>7.3 業務日誌、購買與頁面託管</h3>
+<h3 id="zh-TW-adpex">7.3 愛德（AdPex）廣告歸因與轉換統計</h3>
+<table><tbody>
+<tr><th scope="row" style="width:7em">接收方與用途</th><td>應用程式透過 HTTPS 向<a href="https://adpex.ad-concepts.cn/pages/home">愛德（AdPex）</a>的伺服器（adpex.ad-concepts.cn）傳送符合第 3.5 節條件的事件，用於依廣告活動統計本應用程式的啟用次數、付費次數和金額。</td></tr>
+<tr><th scope="row">啟用（ACTIVATE）</th><td>應用程式以首次向 Apple 查詢歸因的時間作為啟用時間。日常開啟應用程式不會重複計為啟用。啟用事件不含購買金額。</td></tr>
+<tr><th scope="row">付費（PAY）</th><td>僅在我們另行啟用付費回傳後，應用程式才會依據有效的 Apple 歸因結果和經 App Store 驗證的交易傳送付費事件。例如首次購買、免費試用後首次付費、到期後主動重新訂閱或付費變更方案。應用程式可使用本機已有的歸因結果，無須再次查詢 Apple。</td></tr>
+<tr><th scope="row">不計入付費的情況</th><td>免費交易、同一方案的一般續訂、回復購買、家庭共享和傳送前已撤銷的交易不計為新增付費。應用程式不會向愛德傳送退款事件。</td></tr>
+<tr><th scope="row">兩類事件均包含</th><td>本應用程式的 App Store 編號，廣告帳戶、廣告活動、廣告群組、關鍵字和廣告的編號，歸因結果、歸因類型、轉換類型（下載、重新下載或預訂）、國家或地區，以及事件類型、時間、時區標記和幣別。愛德可看到網路請求的來源 IP 位址。</td></tr>
+<tr><th scope="row">付費金額與時間</th><td>付費事件另含該筆交易的實際金額，使用交易原幣別。事件時間為應用程式首次將該筆交易列入待傳送佇列的時間，可能與扣款時間不同。</td></tr>
+<tr><th scope="row">不會傳送給愛德</th><td>應用程式不會在事件中附上裝置廣告識別碼（IDFA）、開發者識別碼（IDFV）、安裝識別碼、Apple 歸因權杖、交易編號、商品編號、收據、所選應用程式清單或保險箱內容。關閉方式請見<a href="#zh-TW-withdraw">第 8.1 節</a>。</td></tr>
+</tbody></table>
+<h3>7.4 業務日誌、購買與頁面託管</h3>
 <ul>
 <li>業務日誌服務（logs.onlinedo.cn）用於統計功能操作和購買結果，接收第 3.5 節列明的事件、裝置與安裝標識及獲准使用的廣告歸因欄位，透過 HTTPS 傳輸；不接收保險箱檔案、聯絡人或筆記正文。</li>
 <li>Apple／App Store 透過 StoreKit 提供商品、支付、訂閱和恢復購買服務，適用 <a href="https://www.apple.com/legal/privacy/">Apple 隱私權政策</a>。</li>
@@ -388,14 +416,15 @@ footer a{color:inherit}
 <p>第三方獨立處理資訊的規則及保留安排以其政策為準。我們不會出售您的個人資訊；統計和歸因資料不包含保險箱內容或所選應用清單。您可按第 11 節聯絡我們申請查閱或刪除已傳送的資訊。</p>
 
 <h2 id="zh-TW-8">8. 您的權利</h2>
-<h3>8.1 撤回授權同意</h3>
-<p>您可在「設定 → 關於與隱私說明」關閉「選用統計與診斷」，或從 iOS「設定 → 隱私權與安全性 → 追蹤」撤回系統許可。關閉任一項後，應用停止發起新的統計事件、業務日誌和歸因請求。已啟動的友盟自動崩潰與效能監控須完全退出並重新開啟應用才會停止。應用保護、商品查詢和會員權益繼續工作。您也可聯絡我們處理已傳送資料的查閱或刪除請求。</p>
+<h3 id="zh-TW-withdraw">8.1 撤回授權同意</h3>
+<p>您可隨時在應用程式內「設定 → 關於與隱私說明」關閉「選用統計與診斷」。關閉後，應用程式會停止傳送新的統計事件和業務日誌，也不再向 Apple 查詢歸因或向愛德傳送啟用、付費事件。應用程式會清除本機的臨時歸因權杖、歸因結果、歸因用的交易紀錄和待傳送工作。應用程式會保留防止重複統計安裝的標記。</p>
+<p>關閉開關不會自動刪除愛德等服務已收到的資料。您可依<a href="#zh-TW-11">第 11 節</a>聯絡我們申請查閱或刪除。若友盟自動當機與效能監控已啟動，請完全退出並重新開啟應用程式以停止監控。關閉選用統計不影響應用程式保護、商品查詢、購買、回復購買或會員權益。</p>
 <h3>8.2 刪除</h3>
 <p>您可以在「應用鎖」中刪除您的檔案資訊和其他資料。解除安裝 iOS 裝置上的「應用鎖」App 即會連同全部本地資料一併移除；若您的檔案已從系統相簿刪除，也可透過系統「照片」App 的「最近刪除」進行恢復。</p>
 <h3>8.3 更正</h3>
 <p>您可以在應用內修改應用鎖定配置、修改獨立密碼，或刪除已加密的檔案與相關記錄。</p>
 <h3>8.4 訪問隱私權政策</h3>
-<p>您可從應用內「設定 → 關於與隱私說明 → 檢視隱私權政策」或首次可選統計提示開啟本政策。檢視政策不會開啟統計。</p>
+<p>您可從應用內「設定 → 關於與隱私說明 → 檢視隱私權政策」開啟本政策。檢視政策不會開啟統計。</p>
 <h3>8.5 停止運營時的告知</h3>
 <p>如我們停止運營，將及時停止收集您個人資訊的活動，以逐一送達或公告的形式通知您，並對所持有的您的個人資訊進行刪除或匿名化處理。</p>
 
@@ -414,13 +443,14 @@ footer a{color:inherit}
 <p>1. 為保障「應用鎖」能實現與安全穩定執行，我們將根據實際業務場景申請或使用作業系統的相關權限。</p>
 <p>2. 為保障您的知情權，我們透過上表展示產品可能申請、使用的相關作業系統權限，您可以根據實際需要對相關權限進行管理。</p>
 <p>3. 根據產品升級，申請、使用權限的型別與目的會隨產品功能變動，我們將及時調整列表以確保您及時獲悉權限的申請與使用情況。</p>
-<p>4. 螢幕使用時間等功能權限和追蹤許可均由 iOS 獨立管理。拒絕可選統計或追蹤不影響本機保護和購買、恢復會員。</p>
+<p>4. 螢幕使用時間等功能權限均由 iOS 獨立管理。拒絕可選統計不影響本機保護和購買、恢復會員。</p>
 </section>
 
 <!-- ======================= English ======================= -->
 <section class="doc" id="doc-en" data-doc="en" lang="en">
 <h1>"App Lock" Privacy Policy</h1>
-<p>Updated December 11, 2026. Developer: chenzhengsoft. Contact: <a href="mailto:chenzhengsoft@outlook.com">chenzhengsoft@outlook.com</a>.</p>
+<p>Updated December 29, 2026. Developer: chenzhengsoft. Contact: <a href="mailto:chenzhengsoft@outlook.com">chenzhengsoft@outlook.com</a>.</p>
+<p>This update explains <a href="#en-adpex">how AdPex measures activations and purchases from ads</a>. You can <a href="#en-withdraw">turn off optional analytics and diagnostics</a> at any time.</p>
 
 <nav class="toc" aria-label="Contents">
   <p class="toc-t">Contents</p>
@@ -456,7 +486,7 @@ footer a{color:inherit}
 <tr><td>Camera</td><td>Used by intrusion capture to record an image and show you a warning when an unauthorized capture attempt is detected. Captured images stay on your device.</td><td>Intrusion capture is unavailable; other features are unaffected.</td></tr>
 <tr><td>Face ID</td><td>Used to verify the user when you view encrypted content, change configurations or unlock. Verification is performed by iOS; the app neither obtains nor stores your facial data.</td><td>Face ID unlock is unavailable, but you can still unlock with your standalone password.</td></tr>
 <tr><td>Photo Library Additions</td><td>Used only when you explicitly choose to write results back to the system photo library.</td><td>Results cannot be saved back to the system photo library; other features are unaffected.</td></tr>
-<tr><td>App Tracking Transparency (ATT)</td><td>After you enable optional analytics, iOS can request permission to measure advertising results and associate them with feature and purchase events on this device.</td><td>Without permission the app does not start UMeng analytics or performance monitoring, business event reporting or Apple Ads attribution. App protection and membership still work.</td></tr>
+
 </tbody>
 </table>
 <p>You can manage these permissions at any time in system settings. Unless required by law, refusing to provide the relevant information only makes the corresponding feature unavailable.</p>
@@ -483,21 +513,23 @@ footer a{color:inherit}
 <li>other circumstances provided for by applicable laws and regulations.</li>
 </ul>
 <h3>3.5 Optional analytics, diagnostics and advertising measurement</h3>
-<p>This app starts the optional services below only after you enable optional analytics and diagnostics, iOS authorizes tracking for this app, and the relevant service configuration is enabled. These are the activation conditions chosen for this app. You can change your choice in the app or in iOS Settings. If automatic diagnostics are already running, follow section 8.1 to stop them.</p>
+<p>Optional analytics and diagnostics are off by default. Each service below runs only if you opt in within the app and that service is enabled in the configuration. The app does not request system tracking permission. Section 8.1 explains how to withdraw consent.</p>
 <ul>
-<li>UMeng analytics processes feature interactions and their outcomes, switch states and device and app information. Purchase-success events go to the business event service. To help diagnose problems, UMeng also monitors crashes, hangs, launch performance, memory and page performance. The SDK may process device and app information, identifiers such as IDFV and SDK-generated identifiers (and IDFA where actually available under system authorization and SDK configuration), network status, source IP address, session timing and performance diagnostics. When reporting attribution, the app may also send the installation identifier and attribution details to UMeng. Available identifiers depend on system permission and SDK settings. Collection of network bodies, web bridge content and application logs is disabled.</li>
+<li>UMeng analytics processes feature interactions and their outcomes, switch states and device and app information. Purchase-success events go to the business event service. To help diagnose problems, UMeng also monitors crashes, hangs, launch performance, memory and page performance. The SDK may process device and app information, identifiers such as IDFV and SDK-generated identifiers, network status, source IP address, session timing and performance diagnostics. When reporting attribution, the app may also send the installation identifier and attribution details to UMeng. Available identifiers depend on system permission and SDK settings. Collection of network bodies, web bridge content and application logs is disabled.</li>
 <li>Our business event service at logs.onlinedo.cn may receive an installation identifier, the IDFV supplied by iOS, event time and session information, feature names and counts, switch states, product identifiers and purchase entry points. With advertising measurement enabled, events can also include campaign details to measure which promotions lead to installs, feature use and purchases.</li>
-<li>Apple Ads / AdServices attribution measures installs, feature use and purchases associated with advertising. The app obtains a temporary token from Apple’s AdServices framework and sends it over HTTPS to Apple’s attribution endpoint, api-adservices.apple.com. The token is used only for that query; it is not stored on the device or included in UMeng events or business logs. Apple may return an attribution flag, advertising account, campaign, ad group, keyword and ad identifiers, conversion and claim types, country or region, placement, and click or impression times; available fields depend on Apple’s response. The attribution result is saved locally. When both analytics and attribution are authorized and enabled, the result may be associated with an installation identifier, IDFV, feature interactions or purchase events and sent to UMeng or the business event service. Withdrawing the relevant permission stops new attribution requests and removes the locally saved attribution result.</li>
+<li>The app sends a temporary AdServices token only to Apple (api-adservices.apple.com) to check Apple Ads attribution. To retry after a network interruption, it may store the token on this device until the query finishes, you withdraw consent or the app detects that the token’s 24-hour lifetime has elapsed. The app saves only the standard result, advertising account, campaign, ad group, keyword and ad IDs, conversion and claim types, country or region and placement. It discards click and impression times. When both analytics and attribution are enabled, the app may associate these results with an installation ID, IDFV, feature activity or purchases and send them to UMeng or the business event service.</li>
+<li>We use AdPex to measure which Apple Ads campaigns lead to app activations and purchases. The app reports events to AdPex only if you opt in to optional analytics and diagnostics, we enable the relevant service, and Apple attributes the installation to a matching ad account and provides the required campaign details. The app does not report unattributed installs or purchases to AdPex. See <a href="#en-adpex">section 7.3</a>.</li>
 </ul>
 
 <h2 id="en-4">4. Cookies and similar technologies</h2>
-<p>The app uses local preferences to store your privacy choices, configuration and attribution results. It uses an Apple-issued token temporarily when checking Apple Ads attribution. When accessing hosted pages or other online services, see the relevant provider’s privacy information.</p>
+<p>The app uses local storage to store your privacy choices, configuration and attribution results. It uses an Apple-issued token temporarily when checking Apple Ads attribution. When accessing hosted pages or other online services, see the relevant provider’s privacy information.</p>
 
 <h2 id="en-5">5. Storage and protection of information</h2>
 <h3>5.1 Storage location</h3>
-<p>Vault content, app selections, PIN verification data and keys are stored on this device. The optional data listed in section 3.5 is sent to the respective services when the permissions described there are granted. Processing locations for Apple, UMeng, GitHub, Alibaba Cloud and other online services depend on their service configurations and privacy policies. Currently chenzheng.club uses Alibaba Cloud ESA nodes outside the Chinese mainland, so page and configuration requests and ordinary connection information may be processed outside the Chinese mainland. This does not upload your vault content to the hosting platform.</p>
+<p>Vault content, app selections, PIN verification data and keys are stored on this device. The optional data listed in section 3.5 is sent to the respective services when the permissions described there are granted. Processing locations for Apple, UMeng, AdPex, GitHub, Alibaba Cloud and other online services depend on their service configurations and privacy policies. Currently chenzheng.club uses Alibaba Cloud ESA nodes outside the Chinese mainland, so page and configuration requests and ordinary connection information may be processed outside the Chinese mainland. This does not upload your vault content to the hosting platform.</p>
 <h3>5.2 Retention period</h3>
 <p>We retain information for the period needed to provide the service, respond to feedback and meet legal obligations. Deleting a local copy or uninstalling the app does not automatically delete analytics already sent. You may request access or deletion using the contact in section 11.</p>
+<p>When purchase reporting is enabled, the app stores verified transaction details and reporting status on your device to identify first payments, plan changes and duplicate transactions. The app uses existing transactions for comparison on your device when reporting first starts. It does not report them as new purchases. The app attempts to send activation reports for up to 24 hours after Apple issues the attribution token and purchase reports for up to 24 hours after the app first queues them. These limits apply to sending reports. They do not specify how long AdPex keeps the data it receives.</p>
 <h3>5.3 Security measures</h3>
 <p>We attach great importance to the security of your personal information and take reasonable technical and organizational measures to prevent improper use, unauthorized access, public disclosure, use, modification, damage, loss or leakage:</p>
 <ul>
@@ -521,24 +553,34 @@ footer a{color:inherit}
 <p>We disclose your personal information publicly only in the following cases: after your explicit consent; when required by law, legal procedure, litigation or mandatory demands of competent authorities; and where disclosure is unavoidable, in which case we will inform you in advance of the purpose and the types of information to be disclosed and obtain your explicit consent before disclosing it.</p>
 
 <h2 id="en-7">7. Third-party SDKs, advertising attribution and other services</h2>
-<p>The services below process information for the purposes and under the activation conditions described here. Section 3.5 governs authorization for UMeng analytics, performance diagnostics, business logs and Apple Ads attribution. Declining or withdrawing optional consent does not affect app protection, product lookup, purchases or membership restoration.</p>
+<p>The services below process information for the purposes and under the activation conditions described here. Section 3.5 governs authorization for UMeng analytics, performance diagnostics, business logs, Apple Ads attribution and AdPex reporting. Declining or withdrawing optional consent does not affect app protection, product lookup, purchases or membership restoration.</p>
 <h3>7.1 UMeng mobile analytics SDK (U-App) and application performance monitoring (U-APM)</h3>
 <table><tbody>
 <tr><th scope="row" style="width:7em">Provider</th><td>友盟同欣（北京）科技有限公司 (UMeng).</td></tr>
 <tr><th scope="row" style="width:7em">Purpose</th><td>Measure app activity, feature interactions and outcomes, and diagnose crashes, hangs, launch, memory and page performance to improve the app and its stability.</td></tr>
-<tr><th scope="row" style="width:7em">Information</th><td>Device and app information; IDFV and SDK-generated identifiers (and IDFA where actually available under system authorization and SDK configuration); network status, source IP address, launch and session timing, feature events, crash stacks and performance diagnostics. When attribution reporting is enabled, the SDK may also receive the installation identifier and advertising attribution results described in section 3.5.</td></tr>
-<tr><th scope="row" style="width:7em">Processing and activation</th><td>The SDK collects data during app use and diagnostic events and transmits encrypted reports to UMeng only after optional analytics consent and system tracking authorization are granted and the relevant configuration is enabled. Collection of network bodies, web bridge content and application logs is disabled. UMeng’s own Apple Search Ads and SKAdNetwork attribution features are disabled.</td></tr>
+<tr><th scope="row" style="width:7em">Information</th><td>Device and app information; IDFV and SDK-generated identifiers; network status, source IP address, launch and session timing, feature events, crash stacks and performance diagnostics. When attribution reporting is enabled, the SDK may also receive the installation identifier and advertising attribution results described in section 3.5.</td></tr>
+<tr><th scope="row" style="width:7em">Processing and activation</th><td>The SDK collects data during app use and diagnostic events and transmits encrypted reports to UMeng only after you consent to optional analytics and the relevant configuration is enabled. Collection of network bodies, web bridge content and application logs is disabled. UMeng’s own Apple Search Ads and SKAdNetwork attribution features are disabled.</td></tr>
 <tr><th scope="row" style="width:7em">Controls and policy</th><td>Use the controls in section 8.1 to turn it off. Automatic crash and performance monitors already running stop fully after you quit and reopen the app. See <a href="https://www.umeng.com/page/policy">UMeng’s privacy policy</a>.</td></tr>
 </tbody></table>
-<h3>7.2 Apple Ads / AdServices advertising attribution</h3>
+<h3>7.2 Apple Ads attribution through AdServices</h3>
 <table><tbody>
-<tr><th scope="row" style="width:7em">Provider</th><td>Apple, through the iOS AdServices framework and Apple’s attribution endpoint.</td></tr>
+<tr><th scope="row" style="width:7em">Provider</th><td>Apple provides attribution results through iOS AdServices and its attribution endpoint.</td></tr>
 <tr><th scope="row" style="width:7em">Purpose</th><td>Identify installs and conversions associated with Apple Ads and measure related feature use and purchase outcomes.</td></tr>
 <tr><th scope="row" style="width:7em">Information and recipient</th><td>The temporary attribution token is sent only to Apple. Apple returns the advertising attribution fields listed in section 3.5. The app does not send photos, videos, contact or note content, or the list of selected apps to this endpoint.</td></tr>
 <tr><th scope="row" style="width:7em">Use of results</th><td>Results are saved locally. Only when both analytics and attribution are authorized and enabled may they be associated with an installation identifier, IDFV and feature or purchase events and sent to UMeng or logs.onlinedo.cn. The temporary token is never sent to those services.</td></tr>
-<tr><th scope="row" style="width:7em">Controls and policies</th><td>This app queries attribution only when optional consent, system tracking permission and attribution configuration all permit it. Withdrawing permission stops new queries and removes the local result. See <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a> and <a href="https://www.apple.com/legal/privacy/data/en/apple-advertising/">Apple Advertising &amp; Privacy</a>.</td></tr>
+<tr><th scope="row" style="width:7em">Controls and policies</th><td>This app queries attribution only when in-app consent and attribution settings all permit it. Withdrawing permission stops new queries and removes the local result. See <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a> and <a href="https://www.apple.com/legal/privacy/data/en/apple-advertising/">Apple Advertising &amp; Privacy</a>.</td></tr>
 </tbody></table>
-<h3>7.3 Business events, purchases and hosting</h3>
+<h3 id="en-adpex">7.3 AdPex attribution and conversion reporting</h3>
+<table><tbody>
+<tr><th scope="row" style="width:7em">Recipient and purpose</th><td>The app sends events that meet the conditions in section 3.5 to <a href="https://adpex.ad-concepts.cn/pages/home">AdPex</a> (adpex.ad-concepts.cn) over HTTPS. We use these reports to count activations and purchases and measure revenue for each Apple Ads campaign.</td></tr>
+<tr><th scope="row">Activation (ACTIVATE)</th><td>The activation time is the time of the first attribution query to Apple. Opening the app again does not count as another activation. Activation reports do not include a purchase amount.</td></tr>
+<tr><th scope="row">Purchase (PAY)</th><td>The app reports a purchase only if we also enable purchase reporting, Apple has attributed the install and the App Store has verified the transaction. Eligible purchases include a first purchase, the first charge after a free trial, resubscribing after a subscription expires and switching plans for a fee. The app can use a result saved on your device without querying Apple again.</td></tr>
+<tr><th scope="row">Excluded transactions</th><td>Free transactions, routine renewals of the same plan, restored purchases, Family Sharing and transactions revoked before reporting do not count as new purchases. The app does not send refund events to AdPex.</td></tr>
+<tr><th scope="row">Both reports</th><td>Reports include the app’s App Store ID, IDs for the advertising account, campaign, ad group, keyword and ad, the attribution result and type, conversion type (download, redownload or pre-order), country or region, event type, event time, time zone indicator and currency. AdPex can see the source IP address of the request.</td></tr>
+<tr><th scope="row">Amount and time</th><td>Purchase reports also include the actual amount in the original transaction currency. The event time is when the app first queues the purchase for reporting. This may differ from the time of the charge.</td></tr>
+<tr><th scope="row">Data excluded from reports</th><td>The app does not include the advertising identifier (IDFA), vendor identifier (IDFV), installation ID, Apple attribution token, transaction ID, product ID, receipt, list of selected apps or vault contents in reports to AdPex. See <a href="#en-withdraw">section 8.1</a> to turn off reporting.</td></tr>
+</tbody></table>
+<h3>7.4 Business events, purchases and hosting</h3>
 <ul>
 <li>The business event service at logs.onlinedo.cn measures feature use and purchase outcomes. It receives the events, device and installation identifiers, and authorized advertising attribution fields described in section 3.5 over HTTPS. It does not receive vault files or contact or note content.</li>
 <li>Apple / App Store provides products, payments, subscriptions and restored purchases through StoreKit, subject to <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>.</li>
@@ -547,14 +589,15 @@ footer a{color:inherit}
 <p>Each provider’s policy governs its independent processing and retention. We do not sell your personal information. Analytics and attribution data exclude vault content and your selected app list. Contact us under section 11 to request access to or deletion of information already sent.</p>
 
 <h2 id="en-8">8. Your rights</h2>
-<h3>8.1 Withdrawing consent</h3>
-<p>Turn off optional analytics and diagnostics under Settings → About &amp; Privacy in the app, or revoke the system permission under iOS Settings → Privacy &amp; Security → Tracking. Turning off either permission stops the app from sending new analytics events and business logs or initiating attribution. To stop UMeng’s automatic crash and performance monitors if they are already running, quit and reopen the app. App protection, product lookup and membership continue to work. You may also contact us about access to or deletion of data already sent.</p>
+<h3 id="en-withdraw">8.1 Withdrawing consent</h3>
+<p>You can turn off “Optional analytics and diagnostics” at any time under Settings → About and Privacy in the app. The app stops sending new analytics events and business logs, querying Apple for attribution and reporting activations and purchases to AdPex. It removes the temporary attribution token, attribution results, transaction records used for attribution and queued reports from your device. It keeps flags that prevent the same installation from being counted twice.</p>
+<p>Turning off this setting does not automatically delete data that AdPex or other services have already received. You can <a href="#en-11">contact us</a> to request access or deletion. If UMeng’s automatic crash and performance monitoring has started, quit and reopen the app to stop it completely. You can still protect apps, look up products, purchase or restore membership and use your membership benefits.</p>
 <h3>8.2 Deletion</h3>
 <p>You can delete your files and other data within "App Lock". Uninstalling the "App Lock" app from your iOS device removes all local data along with it. If a file was deleted from the system photo library, you can also recover it from the system Photos app's "Recently Deleted".</p>
 <h3>8.3 Correction</h3>
 <p>You can modify app-locking configurations, change your standalone password, or delete encrypted files and related records inside the app.</p>
 <h3>8.4 Accessing this privacy policy</h3>
-<p>You can open this policy under Settings → About &amp; Privacy → Privacy Policy in the app or from the initial optional analytics prompt. Reading the policy does not enable analytics.</p>
+<p>You can open this policy under Settings → About and Privacy → View privacy policy in the app. Reading the policy does not enable analytics.</p>
 <h3>8.5 Notice on termination of service</h3>
 <p>If we cease operation, we will promptly stop collecting your personal information, notify you by individual delivery or public announcement, and delete or anonymize the personal information we hold.</p>
 
@@ -573,7 +616,7 @@ footer a{color:inherit}
 <p>1. To ensure that "App Lock" operates properly and securely, we request or use relevant operating-system permissions according to actual business scenarios.</p>
 <p>2. To protect your right to know, the table above lists the operating-system permissions the product may request or use. You may manage these permissions as needed.</p>
 <p>3. As the product upgrades, the types and purposes of permissions requested or used change with the product's features, and we will update the list in a timely manner so that you stay informed of permission requests and use.</p>
-<p>4. iOS manages feature permissions such as Screen Time separately from tracking permission. Declining optional analytics or tracking does not affect on-device protection, purchases or membership restoration.</p>
+<p>4. iOS manages feature permissions such as Screen Time. Declining optional analytics does not affect on-device protection, purchases or membership restoration.</p>
 </section>
 
 </main>
